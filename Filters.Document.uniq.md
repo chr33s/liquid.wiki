@@ -1,0 +1,16 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / uniq
+
+**Since:** v1.9.1
+
+Removes any duplicate elements in an array.
+
+Input
+```liquid
+{% assign my_array = "ants, bugs, bees, bugs, ants" | split: ", " %}
+{{ my_array | uniq | join: ", " }}
+```
+
+Output
+```text
+ants, bugs, bees
+```

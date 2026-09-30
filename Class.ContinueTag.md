@@ -1,0 +1,113 @@
+[@chr33s/liquid](../wiki/globals) / ContinueTag
+
+# Class: ContinueTag
+
+Defined in: [tags/continue.ts:4](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/continue.ts#L4)
+
+## Extends
+
+- [`Tag`](../wiki/Class.Tag)
+
+## Constructors
+
+### Constructor
+
+> **new ContinueTag**(`token`, `remainTokens`, `liquid`): `default`
+
+Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L16)
+
+#### Parameters
+
+##### token
+
+[`TagToken`](../wiki/Class.TagToken)
+
+##### remainTokens
+
+[`TopLevelToken`](../wiki/TypeAlias.TopLevelToken)[]
+
+##### liquid
+
+[`Liquid`](../wiki/Class.Liquid)
+
+#### Returns
+
+`default`
+
+#### Inherited from
+
+[`Tag`](../wiki/Class.Tag).[`constructor`](../wiki/Class.Tag#constructor)
+
+## Properties
+
+### liquid
+
+> **liquid**: [`Liquid`](../wiki/Class.Liquid)
+
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L13)
+
+#### Inherited from
+
+[`Tag`](../wiki/Class.Tag).[`liquid`](../wiki/Class.Tag#liquid)
+
+***
+
+### name
+
+> **name**: `string`
+
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L12)
+
+#### Inherited from
+
+[`Tag`](../wiki/Class.Tag).[`name`](../wiki/Class.Tag#name)
+
+***
+
+### token
+
+> **token**: [`TagToken`](../wiki/Class.TagToken)
+
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/template-impl.ts#L2)
+
+#### Inherited from
+
+[`Tag`](../wiki/Class.Tag).[`token`](../wiki/Class.Tag#token)
+
+***
+
+### tokenizer
+
+> `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
+
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L14)
+
+#### Inherited from
+
+[`Tag`](../wiki/Class.Tag).[`tokenizer`](../wiki/Class.Tag#tokenizer)
+
+## Methods
+
+### render()
+
+> **render**(`_ctx`, `_emitter`): `symbol`
+
+Defined in: [tags/continue.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/continue.ts#L5)
+
+#### Parameters
+
+##### \_ctx
+
+[`Context`](../wiki/Class.Context)
+
+##### \_emitter
+
+[`Emitter`](../wiki/Interface.Emitter)
+
+#### Returns
+
+`symbol`
+
+#### Overrides
+
+[`Tag`](../wiki/Class.Tag).[`render`](../wiki/Class.Tag#render)

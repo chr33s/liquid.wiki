@@ -1,0 +1,25 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / downcase
+
+**Since:** v1.9.1
+
+Makes each character in a string lowercase. It has no effect on strings which are already all lowercase.
+
+Input
+```liquid
+{{ "Parker Moore" | downcase }}
+```
+
+Output
+```text
+parker moore
+```
+
+Input
+```liquid
+{{ "apple" | downcase }}
+```
+
+Output
+```text
+apple
+```

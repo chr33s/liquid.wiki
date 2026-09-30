@@ -1,0 +1,29 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / prepend
+
+**Since:** v1.9.1
+
+Adds the specified string to the beginning of another string.
+
+Input
+```liquid
+{{ "apples, oranges, and bananas" | prepend: "Some fruit: " }}
+```
+
+Output
+```text
+Some fruit: apples, oranges, and bananas
+```
+
+`prepend` can also be used with variables:
+
+Input
+```liquid
+{% assign url = "example.com" %}
+{{ "/index.html" | prepend: url }}
+```
+
+Output
+```text
+
+example.com/index.html
+```

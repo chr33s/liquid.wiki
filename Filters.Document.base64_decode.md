@@ -1,0 +1,25 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / base64\_decode
+
+**Since:** v10.24.0
+
+Decodes a Base64-formatted string back to its original text.
+
+Input
+```liquid
+{{ "b25lIHR3byB0aHJlZQ==" | base64_decode }}
+```
+
+Output
+```text
+one two three
+```
+
+Input
+```liquid
+{{ "SGVsbG8sIFdvcmxkISBAIyQl" | base64_decode }}
+```
+
+Output
+```text
+Hello, World! @#$%
+```

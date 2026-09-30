@@ -1,0 +1,41 @@
+[@chr33s/liquid](../wiki/globals) / [Internal](../wiki/Internal) / Render
+
+# Class: Render
+
+Defined in: [render/render.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/render.ts#L7)
+
+## Constructors
+
+### Constructor
+
+> **new Render**(): `Render`
+
+#### Returns
+
+`Render`
+
+## Methods
+
+### renderTemplates()
+
+> **renderTemplates**(`templates`, `ctx`, `emitter?`): `IterableIterator`\<`unknown`\>
+
+Defined in: [render/render.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/render.ts#L8)
+
+#### Parameters
+
+##### templates
+
+[`Template`](../wiki/Interface.Template)[]
+
+##### ctx
+
+[`Context`](../wiki/Class.Context)
+
+##### emitter?
+
+[`Emitter`](../wiki/Interface.Emitter)
+
+#### Returns
+
+`IterableIterator`\<`unknown`\>

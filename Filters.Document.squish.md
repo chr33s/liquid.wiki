@@ -1,0 +1,16 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / squish
+
+**Since:** v11.1.0
+
+Removes leading and trailing whitespace from a string, and replaces every run of whitespace inside it with a single space.
+
+Input
+```liquid
+{{ "  Hello   there,
+    Major Tom.  " | squish }}
+```
+
+Output
+```text
+Hello there, Major Tom.
+```

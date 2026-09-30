@@ -1,0 +1,25 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / array\_to\_sentence\_string
+
+Since v10.13.0.
+
+Convert an array into a sentence. Useful for listing tags. Optional argument for connector.
+
+Input
+```liquid
+{{ "foo,bar,baz" | split: "," | array_to_sentence_string }}
+```
+
+Output
+```text
+foo, bar, and baz
+```
+
+Input
+```liquid
+{{ "foo,bar,baz" | split: "," | array_to_sentence_string: "or" }}
+```
+
+Output
+```text
+foo, bar, or baz
+```

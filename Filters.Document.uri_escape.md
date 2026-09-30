@@ -1,0 +1,17 @@
+[@chr33s/liquid](../wiki/globals) / [Filters](../wiki/Document.Filters) / uri\_escape
+
+Since v10.13.0.
+
+Percent encodes any special characters in a URI. URI escape normally replaces a space with `%20`. [Reserved characters][reserved] will not be escaped.
+
+Input
+```liquid
+{{ "https://example.com/?q=foo, \bar?" | uri_escape }}
+```
+
+Output
+```text
+https://example.com/?q=foo,%20%5Cbar?
+```
+
+[reserved]: https://en.wikipedia.org/wiki/Percent-encoding#Types_of_URI_characters

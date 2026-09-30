@@ -1,0 +1,23 @@
+[@chr33s/liquid](../wiki/globals) / [Tags](../wiki/Document.Tags) / case
+
+**Since:** v1.9.1
+
+Creates a switch statement to compare a variable with different values. `case` initializes the switch statement, and `when` tags compare values.
+
+Input
+```liquid
+{% assign handle = "cake" %}
+{% case handle %}
+  {% when "cake" %}
+     This is a cake
+  {% when "cookie", "biscuit" %}
+     This is a cookie
+  {% else %}
+     This is neither a cake nor a cookie
+{% endcase %}
+```
+
+Output
+```text
+This is a cake
+```
