@@ -2,7 +2,7 @@
 
 # Class: Variable
 
-Defined in: [template/analysis.ts:35](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L35)
+Defined in: [template/analysis.ts:35](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/analysis.ts#L35)
 
 A variable's segments and location, which can be coerced to a string.
 
@@ -12,7 +12,7 @@ A variable's segments and location, which can be coerced to a string.
 
 > **new Variable**(`segments`, `location`): `Variable`
 
-Defined in: [template/analysis.ts:36](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L36)
+Defined in: [template/analysis.ts:36](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/analysis.ts#L36)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [template/analysis.ts:36](https://github.com/chr33s/liquid/blob/b7b0
 
 > `readonly` **location**: [`VariableLocation`](../wiki/Interface.VariableLocation)
 
-Defined in: [template/analysis.ts:38](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L38)
+Defined in: [template/analysis.ts:38](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/analysis.ts#L38)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [template/analysis.ts:38](https://github.com/chr33s/liquid/blob/b7b0
 
 > `readonly` **segments**: (`string` \| `number` \| `Variable`)[]
 
-Defined in: [template/analysis.ts:37](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L37)
+Defined in: [template/analysis.ts:37](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/analysis.ts#L37)
 
 ## Methods
 
@@ -50,7 +50,7 @@ Defined in: [template/analysis.ts:37](https://github.com/chr33s/liquid/blob/b7b0
 
 > **toArray**(): [`SegmentArray`](../wiki/Internal.TypeAlias.SegmentArray)
 
-Defined in: [template/analysis.ts:46](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L46)
+Defined in: [template/analysis.ts:46](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/analysis.ts#L46)
 
 Return this variable's segments as an array, possibly with nested arrays for nested paths.
 
@@ -64,7 +64,7 @@ Return this variable's segments as an array, possibly with nested arrays for nes
 
 > **toString**(): `string`
 
-Defined in: [template/analysis.ts:41](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L41)
+Defined in: [template/analysis.ts:41](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/analysis.ts#L41)
 
 #### Returns
 

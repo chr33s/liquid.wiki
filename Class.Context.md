@@ -2,7 +2,7 @@
 
 # Class: Context
 
-Defined in: [context/context.ts:26](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L26)
+Defined in: [context/context.ts:26](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L26)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [context/context.ts:26](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **new Context**(`env?`, `opts?`, `renderOptions?`, `__namedParameters?`): `Context`
 
-Defined in: [context/context.ts:85](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L85)
+Defined in: [context/context.ts:85](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L85)
 
 #### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [context/context.ts:85](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **depthLimit**: [`Limiter`](../wiki/Internal.Class.Limiter)
 
-Defined in: [context/context.ts:82](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L82)
+Defined in: [context/context.ts:82](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L82)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [context/context.ts:82](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **environments**: [`Scope`](../wiki/TypeAlias.Scope)
 
-Defined in: [context/context.ts:39](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L39)
+Defined in: [context/context.ts:39](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L39)
 
 user passed in scope
 `{% increment %}`, `{% decrement %}` changes this scope,
@@ -74,7 +74,7 @@ whereas `{% capture %}`, `{% assign %}` only hide this scope
 
 > **globals**: [`Scope`](../wiki/TypeAlias.Scope)
 
-Defined in: [context/context.ts:43](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L43)
+Defined in: [context/context.ts:43](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L43)
 
 global scope used as fallback for missing variables
 
@@ -84,7 +84,7 @@ global scope used as fallback for missing variables
 
 > `optional` **liquid?**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [context/context.ts:84](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L84)
+Defined in: [context/context.ts:84](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L84)
 
 Used to resolve filters of parenthesized expressions at render time.
 
@@ -94,7 +94,7 @@ Used to resolve filters of parenthesized expressions at render time.
 
 > **opts**: [`NormalizedFullOptions`](../wiki/Internal.Interface.NormalizedFullOptions)
 
-Defined in: [context/context.ts:74](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L74)
+Defined in: [context/context.ts:74](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L74)
 
 The normalized liquid options object
 
@@ -104,7 +104,7 @@ The normalized liquid options object
 
 > **outputLengthLimit**: [`Limiter`](../wiki/Internal.Class.Limiter)
 
-Defined in: [context/context.ts:81](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L81)
+Defined in: [context/context.ts:81](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L81)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [context/context.ts:81](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **ownPropertyOnly**: `boolean`
 
-Defined in: [context/context.ts:79](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L79)
+Defined in: [context/context.ts:79](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L79)
 
 ***
 
@@ -120,7 +120,7 @@ Defined in: [context/context.ts:79](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **strictVariables**: `boolean`
 
-Defined in: [context/context.ts:78](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L78)
+Defined in: [context/context.ts:78](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L78)
 
 Throw when accessing undefined variable?
 
@@ -130,7 +130,7 @@ Throw when accessing undefined variable?
 
 > **templateLimit**: [`Limiter`](../wiki/Internal.Class.Limiter)
 
-Defined in: [context/context.ts:80](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L80)
+Defined in: [context/context.ts:80](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L80)
 
 ## Accessors
 
@@ -140,7 +140,7 @@ Defined in: [context/context.ts:80](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **get** **operation**(): [`Operation`](../wiki/Internal.Class.Operation) \| `undefined`
 
-Defined in: [context/context.ts:47](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L47)
+Defined in: [context/context.ts:47](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L47)
 
 **`Internal`**
 
@@ -156,7 +156,7 @@ Defined in: [context/context.ts:47](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **get** **operationActive**(): `boolean`
 
-Defined in: [context/context.ts:53](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L53)
+Defined in: [context/context.ts:53](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L53)
 
 **`Internal`**
 
@@ -172,7 +172,7 @@ Defined in: [context/context.ts:53](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **get** **operationOptions**(): [`OperationOptions`](../wiki/Interface.OperationOptions)
 
-Defined in: [context/context.ts:68](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L68)
+Defined in: [context/context.ts:68](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L68)
 
 ##### Returns
 
@@ -186,7 +186,7 @@ Defined in: [context/context.ts:68](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **get** **signal**(): `AbortSignal`
 
-Defined in: [context/context.ts:65](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L65)
+Defined in: [context/context.ts:65](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L65)
 
 ##### Returns
 
@@ -198,7 +198,7 @@ Defined in: [context/context.ts:65](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **\_get**(`paths`): `IterableIterator`\<`unknown`\>
 
-Defined in: [context/context.ts:131](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L131)
+Defined in: [context/context.ts:131](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L131)
 
 #### Parameters
 
@@ -216,7 +216,7 @@ Defined in: [context/context.ts:131](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **\_getFromScope**(`scope`, `paths`, `strictVariables?`): `IterableIterator`\<`unknown`\>
 
-Defined in: [context/context.ts:138](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L138)
+Defined in: [context/context.ts:138](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L138)
 
 #### Parameters
 
@@ -242,7 +242,7 @@ Defined in: [context/context.ts:138](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **bind**\<`T`\>(`owner`, `task`): `Generator`\<`unknown`, `T`, `T`\>
 
-Defined in: [context/context.ts:57](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L57)
+Defined in: [context/context.ts:57](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L57)
 
 **`Internal`**
 
@@ -272,7 +272,7 @@ Defined in: [context/context.ts:57](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **bottom**(): [`Scope`](../wiki/TypeAlias.Scope)
 
-Defined in: [context/context.ts:160](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L160)
+Defined in: [context/context.ts:160](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L160)
 
 #### Returns
 
@@ -284,7 +284,7 @@ Defined in: [context/context.ts:160](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **get**(`paths`): `Promise`\<`unknown`\>
 
-Defined in: [context/context.ts:123](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L123)
+Defined in: [context/context.ts:123](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L123)
 
 #### Parameters
 
@@ -302,7 +302,7 @@ Defined in: [context/context.ts:123](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **getAll**(): [`Scope`](../wiki/TypeAlias.Scope)
 
-Defined in: [context/context.ts:120](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L120)
+Defined in: [context/context.ts:120](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L120)
 
 #### Returns
 
@@ -314,7 +314,7 @@ Defined in: [context/context.ts:120](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **getFromScope**(`scope`, `paths`): `Promise`\<`unknown`\>
 
-Defined in: [context/context.ts:135](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L135)
+Defined in: [context/context.ts:135](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L135)
 
 #### Parameters
 
@@ -336,7 +336,7 @@ Defined in: [context/context.ts:135](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **getRegister**\<`T`\>(`key`, `defaultValue?`): `T`
 
-Defined in: [context/context.ts:108](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L108)
+Defined in: [context/context.ts:108](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L108)
 
 #### Type Parameters
 
@@ -364,7 +364,7 @@ Defined in: [context/context.ts:108](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **pop**(): [`Scope`](../wiki/TypeAlias.Scope) \| `undefined`
 
-Defined in: [context/context.ts:157](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L157)
+Defined in: [context/context.ts:157](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L157)
 
 #### Returns
 
@@ -376,7 +376,7 @@ Defined in: [context/context.ts:157](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **push**(`ctx`): [`Scope`](../wiki/TypeAlias.Scope)
 
-Defined in: [context/context.ts:152](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L152)
+Defined in: [context/context.ts:152](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L152)
 
 #### Parameters
 
@@ -394,7 +394,7 @@ Defined in: [context/context.ts:152](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **readProperty**(`obj`, `key`): `any`
 
-Defined in: [context/context.ts:193](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L193)
+Defined in: [context/context.ts:193](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L193)
 
 #### Parameters
 
@@ -416,7 +416,7 @@ Defined in: [context/context.ts:193](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **restoreRegister**(`keyValues`): `void`
 
-Defined in: [context/context.ts:117](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L117)
+Defined in: [context/context.ts:117](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L117)
 
 #### Parameters
 
@@ -434,7 +434,7 @@ Defined in: [context/context.ts:117](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **saveRegister**(...`keys`): \[`string`, `any`\][]
 
-Defined in: [context/context.ts:114](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L114)
+Defined in: [context/context.ts:114](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L114)
 
 #### Parameters
 
@@ -452,7 +452,7 @@ Defined in: [context/context.ts:114](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **setRegister**(`key`, `value`): `any`
 
-Defined in: [context/context.ts:111](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L111)
+Defined in: [context/context.ts:111](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L111)
 
 #### Parameters
 
@@ -474,7 +474,7 @@ Defined in: [context/context.ts:111](https://github.com/chr33s/liquid/blob/b7b0a
 
 > **spawn**(`scope?`): `Context`
 
-Defined in: [context/context.ts:163](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/context/context.ts#L163)
+Defined in: [context/context.ts:163](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/context/context.ts#L163)
 
 #### Parameters
 

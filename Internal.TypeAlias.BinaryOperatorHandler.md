@@ -4,7 +4,7 @@
 
 > **BinaryOperatorHandler** = (`lhs`, `rhs`, `ctx`) => [`OperatorResult`](../wiki/Internal.TypeAlias.OperatorResult)
 
-Defined in: [render/operator.ts:10](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/operator.ts#L10)
+Defined in: [render/operator.ts:10](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/operator.ts#L10)
 
 ## Parameters
 

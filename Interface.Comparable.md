@@ -2,7 +2,7 @@
 
 # Interface: Comparable
 
-Defined in: [drop/comparable.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/comparable.ts#L9)
+Defined in: [drop/comparable.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/comparable.ts#L9)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [drop/comparable.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1
 
 > **equals**: (`rhs`) => [`ComparableResult`](../wiki/TypeAlias.ComparableResult)
 
-Defined in: [drop/comparable.ts:10](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/comparable.ts#L10)
+Defined in: [drop/comparable.ts:10](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/comparable.ts#L10)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [drop/comparable.ts:10](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **geq**: (`rhs`) => [`ComparableResult`](../wiki/TypeAlias.ComparableResult)
 
-Defined in: [drop/comparable.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/comparable.ts#L12)
+Defined in: [drop/comparable.ts:12](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/comparable.ts#L12)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [drop/comparable.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **gt**: (`rhs`) => [`ComparableResult`](../wiki/TypeAlias.ComparableResult)
 
-Defined in: [drop/comparable.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/comparable.ts#L11)
+Defined in: [drop/comparable.ts:11](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/comparable.ts#L11)
 
 #### Parameters
 
@@ -64,7 +64,7 @@ Defined in: [drop/comparable.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **leq**: (`rhs`) => [`ComparableResult`](../wiki/TypeAlias.ComparableResult)
 
-Defined in: [drop/comparable.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/comparable.ts#L14)
+Defined in: [drop/comparable.ts:14](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/comparable.ts#L14)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [drop/comparable.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **lt**: (`rhs`) => [`ComparableResult`](../wiki/TypeAlias.ComparableResult)
 
-Defined in: [drop/comparable.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/comparable.ts#L13)
+Defined in: [drop/comparable.ts:13](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/comparable.ts#L13)
 
 #### Parameters
 

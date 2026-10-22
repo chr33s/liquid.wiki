@@ -2,7 +2,7 @@
 
 # Class: NullDrop
 
-Defined in: [drop/null-drop.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L5)
+Defined in: [drop/null-drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L5)
 
 ## Extends
 
@@ -36,7 +36,7 @@ Defined in: [drop/null-drop.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e
 
 > **equals**(`value`): `Generator`\<`unknown`, `boolean`, `any`\>
 
-Defined in: [drop/null-drop.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L6)
+Defined in: [drop/null-drop.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L6)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [drop/null-drop.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e
 
 > **geq**(): `boolean`
 
-Defined in: [drop/null-drop.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L12)
+Defined in: [drop/null-drop.ts:12](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L12)
 
 #### Returns
 
@@ -74,7 +74,7 @@ Defined in: [drop/null-drop.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1
 
 > **gt**(): `boolean`
 
-Defined in: [drop/null-drop.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L9)
+Defined in: [drop/null-drop.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L9)
 
 #### Returns
 
@@ -90,7 +90,7 @@ Defined in: [drop/null-drop.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e
 
 > **leq**(): `boolean`
 
-Defined in: [drop/null-drop.ts:18](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L18)
+Defined in: [drop/null-drop.ts:18](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L18)
 
 #### Returns
 
@@ -106,7 +106,7 @@ Defined in: [drop/null-drop.ts:18](https://github.com/chr33s/liquid/blob/b7b0ae1
 
 > **liquidMethodMissing**(`key`, `context`): `any`
 
-Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/drop.ts#L5)
+Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/drop.ts#L5)
 
 #### Parameters
 
@@ -132,7 +132,7 @@ Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b
 
 > **lt**(): `boolean`
 
-Defined in: [drop/null-drop.ts:15](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L15)
+Defined in: [drop/null-drop.ts:15](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L15)
 
 #### Returns
 
@@ -148,7 +148,7 @@ Defined in: [drop/null-drop.ts:15](https://github.com/chr33s/liquid/blob/b7b0ae1
 
 > **valueOf**(): `null`
 
-Defined in: [drop/null-drop.ts:21](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/null-drop.ts#L21)
+Defined in: [drop/null-drop.ts:21](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/null-drop.ts#L21)
 
 Returns the primitive value of the specified object.
 

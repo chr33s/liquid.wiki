@@ -4,4 +4,4 @@
 
 > `const` **defaultOperators**: [`Operators`](../wiki/TypeAlias.Operators)
 
-Defined in: [render/operator.ts:26](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/operator.ts#L26)
+Defined in: [render/operator.ts:26](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/operator.ts#L26)

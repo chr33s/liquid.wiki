@@ -2,7 +2,7 @@
 
 # Class: LiquidLimitError
 
-Defined in: [util/error.ts:93](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L93)
+Defined in: [util/error.ts:93](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L93)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [util/error.ts:93](https://github.com/chr33s/liquid/blob/b7b0ae1e7d7
 
 > **new LiquidLimitError**(`message`): `LiquidLimitError`
 
-Defined in: [util/error.ts:95](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L95)
+Defined in: [util/error.ts:95](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L95)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [util/error.ts:95](https://github.com/chr33s/liquid/blob/b7b0ae1e7d7
 
 > `readonly` **code**: `"LIMIT_EXCEEDED"` = `'LIMIT_EXCEEDED'`
 
-Defined in: [util/error.ts:94](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L94)
+Defined in: [util/error.ts:94](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L94)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [util/error.ts:94](https://github.com/chr33s/liquid/blob/b7b0ae1e7d7
 
 > `static` **is**(`obj`): `obj is LiquidLimitError`
 
-Defined in: [util/error.ts:99](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L99)
+Defined in: [util/error.ts:99](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L99)
 
 #### Parameters
 

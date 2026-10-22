@@ -2,7 +2,7 @@
 
 # Class: OutputToken
 
-Defined in: [tokens/output-token.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/output-token.ts#L5)
+Defined in: [tokens/output-token.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/output-token.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tokens/output-token.ts:5](https://github.com/chr33s/liquid/blob/b7b
 
 > **new OutputToken**(`input`, `begin`, `end`, `options`, `file?`): `OutputToken`
 
-Defined in: [tokens/output-token.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/output-token.ts#L6)
+Defined in: [tokens/output-token.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/output-token.ts#L6)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [tokens/output-token.ts:6](https://github.com/chr33s/liquid/blob/b7b
 
 > **begin**: `number`
 
-Defined in: [tokens/token.ts:7](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L7)
+Defined in: [tokens/token.ts:7](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L7)
 
 #### Inherited from
 
@@ -64,7 +64,7 @@ Defined in: [tokens/token.ts:7](https://github.com/chr33s/liquid/blob/b7b0ae1e7d
 
 > **contentRange**: \[`number`, `number`\]
 
-Defined in: [tokens/delimited-token.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/delimited-token.ts#L8)
+Defined in: [tokens/delimited-token.ts:8](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/delimited-token.ts#L8)
 
 #### Inherited from
 
@@ -76,7 +76,7 @@ Defined in: [tokens/delimited-token.ts:8](https://github.com/chr33s/liquid/blob/
 
 > **end**: `number`
 
-Defined in: [tokens/token.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L8)
+Defined in: [tokens/token.ts:8](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L8)
 
 #### Inherited from
 
@@ -88,7 +88,7 @@ Defined in: [tokens/token.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d
 
 > `optional` **file?**: `string`
 
-Defined in: [tokens/token.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L9)
+Defined in: [tokens/token.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L9)
 
 #### Inherited from
 
@@ -100,7 +100,7 @@ Defined in: [tokens/token.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d
 
 > **input**: `string`
 
-Defined in: [tokens/token.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L6)
+Defined in: [tokens/token.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L6)
 
 #### Inherited from
 
@@ -112,7 +112,7 @@ Defined in: [tokens/token.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d
 
 > **kind**: [`TokenKind`](../wiki/Enumeration.TokenKind)
 
-Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L5)
+Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L5)
 
 #### Inherited from
 
@@ -124,7 +124,7 @@ Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d
 
 > **trimLeft**: `boolean` = `false`
 
-Defined in: [tokens/delimited-token.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/delimited-token.ts#L6)
+Defined in: [tokens/delimited-token.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/delimited-token.ts#L6)
 
 #### Inherited from
 
@@ -136,7 +136,7 @@ Defined in: [tokens/delimited-token.ts:6](https://github.com/chr33s/liquid/blob/
 
 > **trimRight**: `boolean` = `false`
 
-Defined in: [tokens/delimited-token.ts:7](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/delimited-token.ts#L7)
+Defined in: [tokens/delimited-token.ts:7](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/delimited-token.ts#L7)
 
 #### Inherited from
 
@@ -150,7 +150,7 @@ Defined in: [tokens/delimited-token.ts:7](https://github.com/chr33s/liquid/blob/
 
 > **get** **content**(): `string`
 
-Defined in: [tokens/delimited-token.ts:32](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/delimited-token.ts#L32)
+Defined in: [tokens/delimited-token.ts:32](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/delimited-token.ts#L32)
 
 ##### Returns
 
@@ -166,7 +166,7 @@ Defined in: [tokens/delimited-token.ts:32](https://github.com/chr33s/liquid/blob
 
 > **getPosition**(): `number`[]
 
-Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L14)
+Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L14)
 
 #### Returns
 
@@ -182,7 +182,7 @@ Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7
 
 > **getText**(): `string`
 
-Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L11)
+Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L11)
 
 #### Returns
 
@@ -198,7 +198,7 @@ Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae1e7
 
 > **size**(): `number`
 
-Defined in: [tokens/token.ts:24](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L24)
+Defined in: [tokens/token.ts:24](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/token.ts#L24)
 
 #### Returns
 

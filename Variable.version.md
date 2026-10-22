@@ -4,7 +4,7 @@
 
 > `const` **version**: `"[VI]{version}[/VI]"` = `'[VI]{version}[/VI]'`
 
-Defined in: [index.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/index.ts#L9)
+Defined in: [index.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/index.ts#L9)
 
 Supported caller API: [Liquid](../wiki/Class.Liquid), its render, parse, stream, analysis, and registry methods, plus [LiquidOptions](../wiki/Interface.LiquidOptions), [RenderOptions](../wiki/Interface.RenderOptions), [RenderFileOptions](../wiki/Interface.RenderFileOptions), [StaticAnalysis](../wiki/Interface.StaticAnalysis), and [LiquidFailure](../wiki/TypeAlias.LiquidFailure).
 

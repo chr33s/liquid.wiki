@@ -2,7 +2,7 @@
 
 # Class: Output
 
-Defined in: [template/output.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/output.ts#L12)
+Defined in: [template/output.ts:12](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/output.ts#L12)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [template/output.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **new Output**(`token`, `liquid`): `Output`
 
-Defined in: [template/output.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/output.ts#L14)
+Defined in: [template/output.ts:14](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/output.ts#L14)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [template/output.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **token**: [`OutputToken`](../wiki/Internal.Class.OutputToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/template-impl.ts#L2)
 
 #### Implementation of
 
@@ -60,7 +60,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > **value**: [`Value`](../wiki/Class.Value)
 
-Defined in: [template/output.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/output.ts#L13)
+Defined in: [template/output.ts:13](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/output.ts#L13)
 
 ## Methods
 
@@ -68,7 +68,7 @@ Defined in: [template/output.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **arguments**(): [`Arguments`](../wiki/TypeAlias.Arguments)
 
-Defined in: [template/output.ts:36](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/output.ts#L36)
+Defined in: [template/output.ts:36](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/output.ts#L36)
 
 #### Returns
 
@@ -84,7 +84,7 @@ Defined in: [template/output.ts:36](https://github.com/chr33s/liquid/blob/b7b0ae
 
 > **render**(`ctx`, `emitter`): `IterableIterator`\<`unknown`\>
 
-Defined in: [template/output.ts:31](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/output.ts#L31)
+Defined in: [template/output.ts:31](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/output.ts#L31)
 
 #### Parameters
 

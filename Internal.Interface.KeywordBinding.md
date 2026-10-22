@@ -2,7 +2,7 @@
 
 # Interface: KeywordBinding
 
-Defined in: [tags/partial.ts:16](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/partial.ts#L16)
+Defined in: [tags/partial.ts:16](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tags/partial.ts#L16)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [tags/partial.ts:16](https://github.com/chr33s/liquid/blob/b7b0ae1e7
 
 > `optional` **alias?**: `string`
 
-Defined in: [tags/partial.ts:18](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/partial.ts#L18)
+Defined in: [tags/partial.ts:18](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tags/partial.ts#L18)
 
 ***
 
@@ -18,4 +18,4 @@ Defined in: [tags/partial.ts:18](https://github.com/chr33s/liquid/blob/b7b0ae1e7
 
 > **value**: [`ValueToken`](../wiki/TypeAlias.ValueToken)
 
-Defined in: [tags/partial.ts:17](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/partial.ts#L17)
+Defined in: [tags/partial.ts:17](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tags/partial.ts#L17)

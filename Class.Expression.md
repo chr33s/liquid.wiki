@@ -2,7 +2,7 @@
 
 # Class: Expression
 
-Defined in: [render/expression.ts:31](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L31)
+Defined in: [render/expression.ts:31](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/expression.ts#L31)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [render/expression.ts:31](https://github.com/chr33s/liquid/blob/b7b0
 
 > **new Expression**(`tokens`): `Expression`
 
-Defined in: [render/expression.ts:34](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L34)
+Defined in: [render/expression.ts:34](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/expression.ts#L34)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [render/expression.ts:34](https://github.com/chr33s/liquid/blob/b7b0
 
 > `readonly` **postfix**: [`Token`](../wiki/Class.Token)[]
 
-Defined in: [render/expression.ts:32](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L32)
+Defined in: [render/expression.ts:32](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/expression.ts#L32)
 
 ## Methods
 
@@ -36,7 +36,7 @@ Defined in: [render/expression.ts:32](https://github.com/chr33s/liquid/blob/b7b0
 
 > **evaluate**(`ctx`, `lenient?`): `Generator`\<`unknown`, `unknown`, `unknown`\>
 
-Defined in: [render/expression.ts:37](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L37)
+Defined in: [render/expression.ts:37](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/expression.ts#L37)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [render/expression.ts:37](https://github.com/chr33s/liquid/blob/b7b0
 
 > **valid**(): `boolean`
 
-Defined in: [render/expression.ts:57](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L57)
+Defined in: [render/expression.ts:57](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/expression.ts#L57)
 
 #### Returns
 

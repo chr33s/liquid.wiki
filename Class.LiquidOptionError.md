@@ -2,7 +2,7 @@
 
 # Class: LiquidOptionError
 
-Defined in: [util/error.ts:82](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L82)
+Defined in: [util/error.ts:82](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L82)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [util/error.ts:82](https://github.com/chr33s/liquid/blob/b7b0ae1e7d7
 
 > **new LiquidOptionError**(`message`): `LiquidOptionError`
 
-Defined in: [util/error.ts:84](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L84)
+Defined in: [util/error.ts:84](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L84)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [util/error.ts:84](https://github.com/chr33s/liquid/blob/b7b0ae1e7d7
 
 > `readonly` **code**: `"OPTION_ERROR"` = `'OPTION_ERROR'`
 
-Defined in: [util/error.ts:83](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L83)
+Defined in: [util/error.ts:83](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L83)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [util/error.ts:83](https://github.com/chr33s/liquid/blob/b7b0ae1e7d7
 
 > `static` **is**(`obj`): `obj is LiquidOptionError`
 
-Defined in: [util/error.ts:88](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/error.ts#L88)
+Defined in: [util/error.ts:88](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L88)
 
 #### Parameters
 
