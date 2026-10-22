@@ -2,7 +2,7 @@
 
 # Class: HTML
 
-Defined in: [template/html.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/html.ts#L6)
+Defined in: [template/html.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/html.ts#L6)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [template/html.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **new HTML**(`token`): `HTML`
 
-Defined in: [template/html.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/html.ts#L8)
+Defined in: [template/html.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/html.ts#L8)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [template/html.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **token**: [`HTMLToken`](../wiki/Internal.Class.HTMLToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/template-impl.ts#L2)
 
 #### Implementation of
 
@@ -56,7 +56,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > **render**(`ctx`, `emitter`): `IterableIterator`\<`void` \| `Promise`\<`void`\>\>
 
-Defined in: [template/html.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/html.ts#L12)
+Defined in: [template/html.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/html.ts#L12)
 
 #### Parameters
 

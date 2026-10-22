@@ -4,7 +4,7 @@
 
 > **isWordToken**(`val`): `val is IdentifierToken`
 
-Defined in: [util/type-guards.ts:53](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/type-guards.ts#L53)
+Defined in: [util/type-guards.ts:54](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/type-guards.ts#L54)
 
 ## Parameters
 

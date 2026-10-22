@@ -4,7 +4,7 @@
 
 > **analyze**(`template`, `options?`): `Promise`\<[`StaticAnalysis`](../wiki/Interface.StaticAnalysis)\>
 
-Defined in: [template/analysis.ts:247](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/analysis.ts#L247)
+Defined in: [template/analysis.ts:248](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L248)
 
 Statically analyze a template and report variable usage.
 

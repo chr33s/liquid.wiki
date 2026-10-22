@@ -2,7 +2,7 @@
 
 # Class: Loader
 
-Defined in: [fs/loader.ts:18](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/loader.ts#L18)
+Defined in: [fs/loader.ts:18](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/loader.ts#L18)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [fs/loader.ts:18](https://github.com/chr33s/liquid/blob/ffa03ba85c4b
 
 > **new Loader**(`options`): `Loader`
 
-Defined in: [fs/loader.ts:22](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/loader.ts#L22)
+Defined in: [fs/loader.ts:22](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/loader.ts#L22)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [fs/loader.ts:22](https://github.com/chr33s/liquid/blob/ffa03ba85c4b
 
 > **shouldLoadRelative**: (`referencedFile`) => `boolean`
 
-Defined in: [fs/loader.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/loader.ts#L19)
+Defined in: [fs/loader.ts:19](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/loader.ts#L19)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [fs/loader.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba85c4b
 
 > **candidates**(`file`, `dirs`, `currentFile?`): `Generator`\<`string`, `void`, `unknown`\>
 
-Defined in: [fs/loader.ts:71](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/loader.ts#L71)
+Defined in: [fs/loader.ts:71](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/loader.ts#L71)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [fs/loader.ts:71](https://github.com/chr33s/liquid/blob/ffa03ba85c4b
 
 > **load**(`file`, `type`, `currentFile?`, `options?`): `Generator`\<`unknown`, \{ `filepath`: `string`; `source`: `string`; \}, `any`\>
 
-Defined in: [fs/loader.ts:43](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/loader.ts#L43)
+Defined in: [fs/loader.ts:43](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/loader.ts#L43)
 
 #### Parameters
 

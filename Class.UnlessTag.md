@@ -2,7 +2,7 @@
 
 # Class: UnlessTag
 
-Defined in: [tags/unless.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L7)
+Defined in: [tags/unless.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L8)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tags/unless.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba85c4
 
 > **new UnlessTag**(`tagToken`, `remainTokens`, `liquid`, `parser`): `default`
 
-Defined in: [tags/unless.ts:11](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L11)
+Defined in: [tags/unless.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L12)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [tags/unless.ts:11](https://github.com/chr33s/liquid/blob/ffa03ba85c
 
 > **branches**: `object`[] = `[]`
 
-Defined in: [tags/unless.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L8)
+Defined in: [tags/unless.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L9)
 
 #### templates
 
@@ -82,7 +82,7 @@ Defined in: [tags/unless.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85c4
 
 > **elseTemplates**: [`Template`](../wiki/Interface.Template)[] = `[]`
 
-Defined in: [tags/unless.ts:9](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L9)
+Defined in: [tags/unless.ts:10](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L10)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [tags/unless.ts:9](https://github.com/chr33s/liquid/blob/ffa03ba85c4
 
 > **liquid**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L13)
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/tag.ts#L13)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **name**: `string`
 
-Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L12)
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/tag.ts#L12)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **token**: [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/template-impl.ts#L2)
 
 #### Inherited from
 
@@ -126,7 +126,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
 
-Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L14)
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/tag.ts#L14)
 
 #### Inherited from
 
@@ -138,7 +138,7 @@ Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **arguments**(): [`Arguments`](../wiki/TypeAlias.Arguments)
 
-Defined in: [tags/unless.ts:66](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L66)
+Defined in: [tags/unless.ts:67](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L67)
 
 #### Returns
 
@@ -150,7 +150,7 @@ Defined in: [tags/unless.ts:66](https://github.com/chr33s/liquid/blob/ffa03ba85c
 
 > **children**(): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [tags/unless.ts:60](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L60)
+Defined in: [tags/unless.ts:61](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L61)
 
 #### Returns
 
@@ -162,7 +162,7 @@ Defined in: [tags/unless.ts:60](https://github.com/chr33s/liquid/blob/ffa03ba85c
 
 > **render**(`ctx`, `emitter`): `Generator`\<`unknown`, `unknown`, `unknown`\>
 
-Defined in: [tags/unless.ts:47](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/unless.ts#L47)
+Defined in: [tags/unless.ts:48](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/unless.ts#L48)
 
 #### Parameters
 

@@ -5,6 +5,7 @@
 ## Functions
 
 - [isDelimitedToken](../wiki/TypeGuards.Function.isDelimitedToken)
+- [isFilteredValueToken](../wiki/TypeGuards.Function.isFilteredValueToken)
 - [isHTMLToken](../wiki/TypeGuards.Function.isHTMLToken)
 - [isLiteralToken](../wiki/TypeGuards.Function.isLiteralToken)
 - [isNumberToken](../wiki/TypeGuards.Function.isNumberToken)

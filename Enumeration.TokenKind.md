@@ -2,7 +2,7 @@
 
 # Enumeration: TokenKind
 
-Defined in: [parser/token-kind.ts:1](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L1)
+Defined in: [parser/token-kind.ts:1](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L1)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [parser/token-kind.ts:1](https://github.com/chr33s/liquid/blob/ffa03
 
 > **Delimited**: `12`
 
-Defined in: [parser/token-kind.ts:15](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L15)
+Defined in: [parser/token-kind.ts:15](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L15)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [parser/token-kind.ts:15](https://github.com/chr33s/liquid/blob/ffa0
 
 > **Filter**: `32`
 
-Defined in: [parser/token-kind.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L7)
+Defined in: [parser/token-kind.ts:7](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L7)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [parser/token-kind.ts:7](https://github.com/chr33s/liquid/blob/ffa03
 
 > **FilteredValue**: `4096`
 
-Defined in: [parser/token-kind.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L14)
+Defined in: [parser/token-kind.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L14)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [parser/token-kind.ts:14](https://github.com/chr33s/liquid/blob/ffa0
 
 > **Hash**: `64`
 
-Defined in: [parser/token-kind.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L8)
+Defined in: [parser/token-kind.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L8)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [parser/token-kind.ts:8](https://github.com/chr33s/liquid/blob/ffa03
 
 > **HTML**: `16`
 
-Defined in: [parser/token-kind.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L6)
+Defined in: [parser/token-kind.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L6)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [parser/token-kind.ts:6](https://github.com/chr33s/liquid/blob/ffa03
 
 > **Literal**: `2`
 
-Defined in: [parser/token-kind.ts:3](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L3)
+Defined in: [parser/token-kind.ts:3](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L3)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [parser/token-kind.ts:3](https://github.com/chr33s/liquid/blob/ffa03
 
 > **Number**: `1`
 
-Defined in: [parser/token-kind.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L2)
+Defined in: [parser/token-kind.ts:2](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L2)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [parser/token-kind.ts:2](https://github.com/chr33s/liquid/blob/ffa03
 
 > **Operator**: `2048`
 
-Defined in: [parser/token-kind.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L13)
+Defined in: [parser/token-kind.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L13)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [parser/token-kind.ts:13](https://github.com/chr33s/liquid/blob/ffa0
 
 > **Output**: `8`
 
-Defined in: [parser/token-kind.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L5)
+Defined in: [parser/token-kind.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L5)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [parser/token-kind.ts:5](https://github.com/chr33s/liquid/blob/ffa03
 
 > **PropertyAccess**: `128`
 
-Defined in: [parser/token-kind.ts:9](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L9)
+Defined in: [parser/token-kind.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L9)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [parser/token-kind.ts:9](https://github.com/chr33s/liquid/blob/ffa03
 
 > **Quoted**: `1024`
 
-Defined in: [parser/token-kind.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L12)
+Defined in: [parser/token-kind.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L12)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [parser/token-kind.ts:12](https://github.com/chr33s/liquid/blob/ffa0
 
 > **Range**: `512`
 
-Defined in: [parser/token-kind.ts:11](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L11)
+Defined in: [parser/token-kind.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L11)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [parser/token-kind.ts:11](https://github.com/chr33s/liquid/blob/ffa0
 
 > **Tag**: `4`
 
-Defined in: [parser/token-kind.ts:4](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L4)
+Defined in: [parser/token-kind.ts:4](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L4)
 
 ***
 
@@ -114,4 +114,4 @@ Defined in: [parser/token-kind.ts:4](https://github.com/chr33s/liquid/blob/ffa03
 
 > **Word**: `256`
 
-Defined in: [parser/token-kind.ts:10](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/parser/token-kind.ts#L10)
+Defined in: [parser/token-kind.ts:10](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/parser/token-kind.ts#L10)

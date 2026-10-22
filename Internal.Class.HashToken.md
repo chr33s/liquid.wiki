@@ -2,7 +2,7 @@
 
 # Class: HashToken
 
-Defined in: [tokens/hash-token.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L6)
+Defined in: [tokens/hash-token.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L6)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tokens/hash-token.ts:6](https://github.com/chr33s/liquid/blob/ffa03
 
 > **new HashToken**(`input`, `begin`, `end`, `name`, `value?`, `file?`): `HashToken`
 
-Defined in: [tokens/hash-token.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L7)
+Defined in: [tokens/hash-token.ts:7](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L7)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [tokens/hash-token.ts:7](https://github.com/chr33s/liquid/blob/ffa03
 
 > **begin**: `number`
 
-Defined in: [tokens/hash-token.ts:9](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L9)
+Defined in: [tokens/hash-token.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L9)
 
 #### Inherited from
 
@@ -68,7 +68,7 @@ Defined in: [tokens/hash-token.ts:9](https://github.com/chr33s/liquid/blob/ffa03
 
 > **end**: `number`
 
-Defined in: [tokens/hash-token.ts:10](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L10)
+Defined in: [tokens/hash-token.ts:10](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L10)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [tokens/hash-token.ts:10](https://github.com/chr33s/liquid/blob/ffa0
 
 > `optional` **file?**: `string`
 
-Defined in: [tokens/hash-token.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L13)
+Defined in: [tokens/hash-token.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L13)
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [tokens/hash-token.ts:13](https://github.com/chr33s/liquid/blob/ffa0
 
 > **input**: `string`
 
-Defined in: [tokens/hash-token.ts:8](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L8)
+Defined in: [tokens/hash-token.ts:8](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L8)
 
 #### Inherited from
 
@@ -104,7 +104,7 @@ Defined in: [tokens/hash-token.ts:8](https://github.com/chr33s/liquid/blob/ffa03
 
 > **kind**: [`TokenKind`](../wiki/Enumeration.TokenKind)
 
-Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/token.ts#L5)
+Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L5)
 
 #### Inherited from
 
@@ -116,7 +116,7 @@ Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c
 
 > **name**: [`IdentifierToken`](../wiki/Internal.Class.IdentifierToken)
 
-Defined in: [tokens/hash-token.ts:11](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L11)
+Defined in: [tokens/hash-token.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L11)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [tokens/hash-token.ts:11](https://github.com/chr33s/liquid/blob/ffa0
 
 > `optional` **value?**: [`ValueToken`](../wiki/TypeAlias.ValueToken)
 
-Defined in: [tokens/hash-token.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/hash-token.ts#L12)
+Defined in: [tokens/hash-token.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/hash-token.ts#L12)
 
 ## Methods
 
@@ -132,7 +132,7 @@ Defined in: [tokens/hash-token.ts:12](https://github.com/chr33s/liquid/blob/ffa0
 
 > **getPosition**(): `number`[]
 
-Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/token.ts#L14)
+Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L14)
 
 #### Returns
 
@@ -148,7 +148,7 @@ Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **getText**(): `string`
 
-Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/token.ts#L11)
+Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L11)
 
 #### Returns
 
@@ -164,7 +164,7 @@ Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **size**(): `number`
 
-Defined in: [tokens/token.ts:24](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tokens/token.ts#L24)
+Defined in: [tokens/token.ts:24](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tokens/token.ts#L24)
 
 #### Returns
 

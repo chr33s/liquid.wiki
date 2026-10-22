@@ -2,7 +2,7 @@
 
 # Class: EmptyDrop
 
-Defined in: [drop/empty-drop.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L5)
+Defined in: [drop/empty-drop.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L5)
 
 ## Extends
 
@@ -38,9 +38,9 @@ Defined in: [drop/empty-drop.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba
 
 ### equals()
 
-> **equals**(`value`): `boolean`
+> **equals**(`value`): `Generator`\<`unknown`, `boolean`, `any`\>
 
-Defined in: [drop/empty-drop.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L6)
+Defined in: [drop/empty-drop.ts:6](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L6)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [drop/empty-drop.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba
 
 #### Returns
 
-`boolean`
+`Generator`\<`unknown`, `boolean`, `any`\>
 
 #### Implementation of
 
@@ -62,7 +62,7 @@ Defined in: [drop/empty-drop.ts:6](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **geq**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:16](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L16)
+Defined in: [drop/empty-drop.ts:16](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L16)
 
 #### Returns
 
@@ -78,7 +78,7 @@ Defined in: [drop/empty-drop.ts:16](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **gt**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L13)
+Defined in: [drop/empty-drop.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L13)
 
 #### Returns
 
@@ -94,7 +94,7 @@ Defined in: [drop/empty-drop.ts:13](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **leq**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:22](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L22)
+Defined in: [drop/empty-drop.ts:22](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L22)
 
 #### Returns
 
@@ -110,7 +110,7 @@ Defined in: [drop/empty-drop.ts:22](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **liquidMethodMissing**(`key`, `context`): `any`
 
-Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/drop.ts#L5)
+Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/drop.ts#L5)
 
 #### Parameters
 
@@ -136,7 +136,7 @@ Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **lt**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L19)
+Defined in: [drop/empty-drop.ts:19](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L19)
 
 #### Returns
 
@@ -152,7 +152,7 @@ Defined in: [drop/empty-drop.ts:19](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **valueOf**(): `string`
 
-Defined in: [drop/empty-drop.ts:25](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L25)
+Defined in: [drop/empty-drop.ts:25](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L25)
 
 Returns the primitive value of the specified object.
 
@@ -166,7 +166,7 @@ Returns the primitive value of the specified object.
 
 > `static` **is**(`value`): `value is EmptyDrop`
 
-Defined in: [drop/empty-drop.ts:28](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/drop/empty-drop.ts#L28)
+Defined in: [drop/empty-drop.ts:28](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/drop/empty-drop.ts#L28)
 
 #### Parameters
 

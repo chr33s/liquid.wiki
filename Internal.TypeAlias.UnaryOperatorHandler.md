@@ -2,9 +2,9 @@
 
 # Type Alias: UnaryOperatorHandler
 
-> **UnaryOperatorHandler** = (`operand`, `ctx`) => `boolean`
+> **UnaryOperatorHandler** = (`operand`, `ctx`) => [`OperatorResult`](../wiki/Internal.TypeAlias.OperatorResult)
 
-Defined in: [render/operator.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/operator.ts#L7)
+Defined in: [render/operator.ts:9](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/operator.ts#L9)
 
 ## Parameters
 
@@ -18,4 +18,4 @@ Defined in: [render/operator.ts:7](https://github.com/chr33s/liquid/blob/ffa03ba
 
 ## Returns
 
-`boolean`
+[`OperatorResult`](../wiki/Internal.TypeAlias.OperatorResult)

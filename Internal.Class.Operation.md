@@ -2,7 +2,7 @@
 
 # Class: Operation
 
-Defined in: [util/operation.ts:18](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L18)
+Defined in: [util/operation.ts:18](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L18)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [util/operation.ts:18](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **new Operation**(...`signals`): `Operation`
 
-Defined in: [util/operation.ts:29](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L29)
+Defined in: [util/operation.ts:29](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L29)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [util/operation.ts:29](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > `readonly` **controller**: `AbortController`
 
-Defined in: [util/operation.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L19)
+Defined in: [util/operation.ts:19](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L19)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [util/operation.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > `readonly` **signal**: `AbortSignal`
 
-Defined in: [util/operation.ts:20](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L20)
+Defined in: [util/operation.ts:20](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L20)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [util/operation.ts:20](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **abort**(`reason?`): `void`
 
-Defined in: [util/operation.ts:46](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L46)
+Defined in: [util/operation.ts:46](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L46)
 
 #### Parameters
 
@@ -62,7 +62,7 @@ Defined in: [util/operation.ts:46](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **check**(): `void`
 
-Defined in: [util/operation.ts:53](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L53)
+Defined in: [util/operation.ts:53](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L53)
 
 #### Returns
 
@@ -74,7 +74,7 @@ Defined in: [util/operation.ts:53](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **checkpoint**(): `Promise`\<`void`\> \| `undefined`
 
-Defined in: [util/operation.ts:58](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L58)
+Defined in: [util/operation.ts:58](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L58)
 
 #### Returns
 
@@ -86,7 +86,7 @@ Defined in: [util/operation.ts:58](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **covers**(`signal?`): `boolean`
 
-Defined in: [util/operation.ts:42](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L42)
+Defined in: [util/operation.ts:42](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L42)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [util/operation.ts:42](https://github.com/chr33s/liquid/blob/ffa03ba
 
 > **drain**(): `Promise`\<`void`\>
 
-Defined in: [util/operation.ts:110](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L110)
+Defined in: [util/operation.ts:110](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L110)
 
 #### Returns
 
@@ -116,7 +116,7 @@ Defined in: [util/operation.ts:110](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **finish**(): `void`
 
-Defined in: [util/operation.ts:114](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L114)
+Defined in: [util/operation.ts:114](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L114)
 
 #### Returns
 
@@ -128,7 +128,7 @@ Defined in: [util/operation.ts:114](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **join**\<`T`\>(`task`): `Promise`\<`T`\>
 
-Defined in: [util/operation.ts:101](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L101)
+Defined in: [util/operation.ts:101](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L101)
 
 #### Type Parameters
 
@@ -152,7 +152,7 @@ Defined in: [util/operation.ts:101](https://github.com/chr33s/liquid/blob/ffa03b
 
 > **wait**\<`T`\>(`value`): `Promise`\<`T`\>
 
-Defined in: [util/operation.ts:69](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L69)
+Defined in: [util/operation.ts:69](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L69)
 
 #### Type Parameters
 

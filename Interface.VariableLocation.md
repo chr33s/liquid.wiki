@@ -2,7 +2,7 @@
 
 # Interface: VariableLocation
 
-Defined in: [template/analysis.ts:20](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/analysis.ts#L20)
+Defined in: [template/analysis.ts:21](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L21)
 
 Row, column and file name where a variable was found.
 
@@ -12,7 +12,7 @@ Row, column and file name where a variable was found.
 
 > **col**: `number`
 
-Defined in: [template/analysis.ts:22](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/analysis.ts#L22)
+Defined in: [template/analysis.ts:23](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L23)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [template/analysis.ts:22](https://github.com/chr33s/liquid/blob/ffa0
 
 > `optional` **file?**: `string`
 
-Defined in: [template/analysis.ts:23](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/analysis.ts#L23)
+Defined in: [template/analysis.ts:24](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L24)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [template/analysis.ts:23](https://github.com/chr33s/liquid/blob/ffa0
 
 > **row**: `number`
 
-Defined in: [template/analysis.ts:21](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/analysis.ts#L21)
+Defined in: [template/analysis.ts:22](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/analysis.ts#L22)

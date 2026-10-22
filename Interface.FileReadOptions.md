@@ -2,7 +2,7 @@
 
 # Interface: FileReadOptions
 
-Defined in: [fs/fs.ts:3](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/fs.ts#L3)
+Defined in: [fs/fs.ts:3](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/fs.ts#L3)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [fs/fs.ts:3](https://github.com/chr33s/liquid/blob/ffa03ba85c4b38607
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/util/operation.ts#L2)
+Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/util/operation.ts#L2)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba8
 
 > `optional` **sourceByteLimit?**: `number`
 
-Defined in: [fs/fs.ts:4](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/fs.ts#L4)
+Defined in: [fs/fs.ts:4](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/fs.ts#L4)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [fs/fs.ts:4](https://github.com/chr33s/liquid/blob/ffa03ba85c4b38607
 
 > `optional` **sourceCodeUnitLimit?**: `number`
 
-Defined in: [fs/fs.ts:5](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/fs/fs.ts#L5)
+Defined in: [fs/fs.ts:5](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/fs/fs.ts#L5)

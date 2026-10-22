@@ -2,7 +2,7 @@
 
 # Class: ForTag
 
-Defined in: [tags/for.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L12)
+Defined in: [tags/for.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L12)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tags/for.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **new ForTag**(`token`, `remainTokens`, `liquid`, `parser`): `default`
 
-Defined in: [tags/for.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L19)
+Defined in: [tags/for.ts:19](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L19)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [tags/for.ts:19](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **collection**: [`ValueToken`](../wiki/TypeAlias.ValueToken)
 
-Defined in: [tags/for.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L14)
+Defined in: [tags/for.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L14)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [tags/for.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **elseTemplates**: [`Template`](../wiki/Interface.Template)[] = `[]`
 
-Defined in: [tags/for.ts:17](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L17)
+Defined in: [tags/for.ts:17](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L17)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [tags/for.ts:17](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **hash**: [`Hash`](../wiki/Class.Hash)
 
-Defined in: [tags/for.ts:15](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L15)
+Defined in: [tags/for.ts:15](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L15)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [tags/for.ts:15](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **liquid**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L13)
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/tag.ts#L13)
 
 #### Inherited from
 
@@ -84,7 +84,7 @@ Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **name**: `string`
 
-Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L12)
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/tag.ts#L12)
 
 #### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **templates**: [`Template`](../wiki/Interface.Template)[] = `[]`
 
-Defined in: [tags/for.ts:16](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L16)
+Defined in: [tags/for.ts:16](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L16)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [tags/for.ts:16](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **token**: [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/template-impl.ts#L2)
 
 #### Inherited from
 
@@ -116,7 +116,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
 
-Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/template/tag.ts#L14)
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/template/tag.ts#L14)
 
 #### Inherited from
 
@@ -128,7 +128,7 @@ Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/ffa03ba85
 
 > **variable**: `string`
 
-Defined in: [tags/for.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L13)
+Defined in: [tags/for.ts:13](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L13)
 
 ## Methods
 
@@ -136,7 +136,7 @@ Defined in: [tags/for.ts:13](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **arguments**(): [`Arguments`](../wiki/TypeAlias.Arguments)
 
-Defined in: [tags/for.ts:91](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L91)
+Defined in: [tags/for.ts:91](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L91)
 
 #### Returns
 
@@ -148,7 +148,7 @@ Defined in: [tags/for.ts:91](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **blockScope**(`child?`): `Iterable`\<`string`\>
 
-Defined in: [tags/for.ts:98](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L98)
+Defined in: [tags/for.ts:98](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L98)
 
 #### Parameters
 
@@ -166,7 +166,7 @@ Defined in: [tags/for.ts:98](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **children**(): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [tags/for.ts:87](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L87)
+Defined in: [tags/for.ts:87](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L87)
 
 #### Returns
 
@@ -178,7 +178,7 @@ Defined in: [tags/for.ts:87](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3
 
 > **render**(`ctx`, `emitter`): `Generator`\<`unknown`, `unknown`, `unknown`\>
 
-Defined in: [tags/for.ts:40](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/tags/for.ts#L40)
+Defined in: [tags/for.ts:40](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/tags/for.ts#L40)
 
 #### Parameters
 

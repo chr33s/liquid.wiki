@@ -83,6 +83,7 @@
 - [QuotedToken](../wiki/Interface.QuotedToken)
 - [PropertyAccessToken](../wiki/Interface.PropertyAccessToken)
 - [NumberToken](../wiki/Interface.NumberToken)
+- [FilteredValueToken](../wiki/Interface.FilteredValueToken)
 - [LiquidOptions](../wiki/Interface.LiquidOptions)
 - [RenderOptions](../wiki/Interface.RenderOptions)
 - [RenderFileOptions](../wiki/Interface.RenderFileOptions)
@@ -94,6 +95,7 @@
 
 - [Trie](../wiki/TypeAlias.Trie)
 - [LiquidFailure](../wiki/TypeAlias.LiquidFailure)
+- [ComparableResult](../wiki/TypeAlias.ComparableResult)
 - [Operators](../wiki/TypeAlias.Operators)
 - [Scope](../wiki/TypeAlias.Scope)
 - [FilterImplOptions](../wiki/TypeAlias.FilterImplOptions)
@@ -120,6 +122,7 @@
 - [assert](../wiki/Function.assert)
 - [isLiquidFailure](../wiki/Function.isLiquidFailure)
 - [evalToken](../wiki/Function.evalToken)
+- [evalTokenValue](../wiki/Function.evalTokenValue)
 - [evalQuotedToken](../wiki/Function.evalQuotedToken)
 - [isFalsy](../wiki/Function.isFalsy)
 - [isTruthy](../wiki/Function.isTruthy)

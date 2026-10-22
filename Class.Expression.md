@@ -2,7 +2,7 @@
 
 # Class: Expression
 
-Defined in: [render/expression.ts:27](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/expression.ts#L27)
+Defined in: [render/expression.ts:31](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L31)
 
 ## Constructors
 
@@ -10,13 +10,13 @@ Defined in: [render/expression.ts:27](https://github.com/chr33s/liquid/blob/ffa0
 
 > **new Expression**(`tokens`): `Expression`
 
-Defined in: [render/expression.ts:30](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/expression.ts#L30)
+Defined in: [render/expression.ts:34](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L34)
 
 #### Parameters
 
 ##### tokens
 
-`IterableIterator`\<[`Token`](../wiki/Class.Token)\>
+`Iterable`\<[`Token`](../wiki/Class.Token)\>
 
 #### Returns
 
@@ -28,7 +28,7 @@ Defined in: [render/expression.ts:30](https://github.com/chr33s/liquid/blob/ffa0
 
 > `readonly` **postfix**: [`Token`](../wiki/Class.Token)[]
 
-Defined in: [render/expression.ts:28](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/expression.ts#L28)
+Defined in: [render/expression.ts:32](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L32)
 
 ## Methods
 
@@ -36,7 +36,7 @@ Defined in: [render/expression.ts:28](https://github.com/chr33s/liquid/blob/ffa0
 
 > **evaluate**(`ctx`, `lenient?`): `Generator`\<`unknown`, `unknown`, `unknown`\>
 
-Defined in: [render/expression.ts:33](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/expression.ts#L33)
+Defined in: [render/expression.ts:37](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L37)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [render/expression.ts:33](https://github.com/chr33s/liquid/blob/ffa0
 
 > **valid**(): `boolean`
 
-Defined in: [render/expression.ts:53](https://github.com/chr33s/liquid/blob/ffa03ba85c4b3860731c466cb03b407560636df2/src/render/expression.ts#L53)
+Defined in: [render/expression.ts:57](https://github.com/chr33s/liquid/blob/b7b0ae1e7d75b3bd1d46a988fad30a5d2f28a6a6/src/render/expression.ts#L57)
 
 #### Returns
 
