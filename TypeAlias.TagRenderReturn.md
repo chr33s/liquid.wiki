@@ -4,4 +4,4 @@
 
 > **TagRenderReturn** = `Generator`\<`unknown`, `unknown`, `unknown`\> \| `Promise`\<`unknown`\> \| `unknown`
 
-Defined in: [template/tag.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L9)
+Defined in: [template/tag.ts:9](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L9)

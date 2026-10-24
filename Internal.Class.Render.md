@@ -2,7 +2,7 @@
 
 # Class: Render
 
-Defined in: [render/render.ts:7](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/render.ts#L7)
+Defined in: [render/render.ts:7](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/render/render.ts#L7)
 
 ## Constructors
 
@@ -20,7 +20,7 @@ Defined in: [render/render.ts:7](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **renderTemplates**(`templates`, `ctx`, `emitter?`): `IterableIterator`\<`unknown`\>
 
-Defined in: [render/render.ts:8](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/render/render.ts#L8)
+Defined in: [render/render.ts:8](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/render/render.ts#L8)
 
 #### Parameters
 

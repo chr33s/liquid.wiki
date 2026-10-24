@@ -2,7 +2,7 @@
 
 # Class: ContinueTag
 
-Defined in: [tags/continue.ts:4](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tags/continue.ts#L4)
+Defined in: [tags/continue.ts:4](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/continue.ts#L4)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tags/continue.ts:4](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **new ContinueTag**(`token`, `remainTokens`, `liquid`): `default`
 
-Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L16)
+Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L16)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **liquid**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L13)
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L13)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **name**: `string`
 
-Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L12)
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L12)
 
 #### Inherited from
 
@@ -68,7 +68,7 @@ Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **token**: [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/template-impl.ts#L2)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
 
-Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L14)
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L14)
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **render**(`_ctx`, `_emitter`): `symbol`
 
-Defined in: [tags/continue.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tags/continue.ts#L5)
+Defined in: [tags/continue.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/continue.ts#L5)
 
 #### Parameters
 

@@ -4,7 +4,7 @@
 
 > **isOperatorToken**(`val`): `val is OperatorToken`
 
-Defined in: [util/type-guards.ts:22](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/type-guards.ts#L22)
+Defined in: [util/type-guards.ts:22](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/type-guards.ts#L22)
 
 ## Parameters
 

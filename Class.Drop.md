@@ -2,7 +2,7 @@
 
 # Abstract Class: Drop
 
-Defined in: [drop/drop.ts:3](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/drop.ts#L3)
+Defined in: [drop/drop.ts:3](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/drop.ts#L3)
 
 ## Extended by
 
@@ -30,7 +30,7 @@ Defined in: [drop/drop.ts:3](https://github.com/chr33s/liquid/blob/80fa712acbaa4
 
 > **liquidMethodMissing**(`key`, `context`): `any`
 
-Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/drop.ts#L5)
+Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/drop.ts#L5)
 
 #### Parameters
 

@@ -4,4 +4,4 @@
 
 > **ParsedFileName** = [`Template`](../wiki/Interface.Template)[] \| [`Token`](../wiki/Class.Token) \| `string` \| `undefined`
 
-Defined in: [tags/partial.ts:14](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tags/partial.ts#L14)
+Defined in: [tags/partial.ts:14](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/partial.ts#L14)

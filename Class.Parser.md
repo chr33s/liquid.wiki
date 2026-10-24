@@ -2,7 +2,7 @@
 
 # Class: Parser
 
-Defined in: [parser/parser.ts:12](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L12)
+Defined in: [parser/parser.ts:12](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L12)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [parser/parser.ts:12](https://github.com/chr33s/liquid/blob/80fa712a
 
 > **new Parser**(`liquid`): `Parser`
 
-Defined in: [parser/parser.ts:18](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L18)
+Defined in: [parser/parser.ts:18](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L18)
 
 #### Parameters
 
@@ -28,7 +28,7 @@ Defined in: [parser/parser.ts:18](https://github.com/chr33s/liquid/blob/80fa712a
 
 > **parse**(`html`, `filepath?`): [`Template`](../wiki/Interface.Template)[]
 
-Defined in: [parser/parser.ts:25](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L25)
+Defined in: [parser/parser.ts:25](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L25)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [parser/parser.ts:25](https://github.com/chr33s/liquid/blob/80fa712a
 
 > **parseFile**(`file`, `type?`, `currentFile?`, `options?`): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[], [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [parser/parser.ts:76](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L76)
+Defined in: [parser/parser.ts:76](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L76)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [parser/parser.ts:76](https://github.com/chr33s/liquid/blob/80fa712a
 
 > **parseStream**(`tokens`): [`ParseStream`](../wiki/Class.ParseStream)\<[`TopLevelToken`](../wiki/TypeAlias.TopLevelToken)\>
 
-Defined in: [parser/parser.ts:72](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L72)
+Defined in: [parser/parser.ts:72](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L72)
 
 #### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [parser/parser.ts:72](https://github.com/chr33s/liquid/blob/80fa712a
 
 > **parseToken**(`token`, `remainTokens`): [`Tag`](../wiki/Class.Tag) \| [`Output`](../wiki/Class.Output) \| [`HTML`](../wiki/Internal.Class.HTML)
 
-Defined in: [parser/parser.ts:55](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L55)
+Defined in: [parser/parser.ts:55](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L55)
 
 #### Parameters
 
@@ -120,7 +120,7 @@ Defined in: [parser/parser.ts:55](https://github.com/chr33s/liquid/blob/80fa712a
 
 > **parseTokens**(`tokens`): [`Template`](../wiki/Interface.Template)[]
 
-Defined in: [parser/parser.ts:39](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parser.ts#L39)
+Defined in: [parser/parser.ts:39](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parser.ts#L39)
 
 #### Parameters
 

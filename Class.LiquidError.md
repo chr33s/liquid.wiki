@@ -2,7 +2,7 @@
 
 # Abstract Class: LiquidError
 
-Defined in: [util/error.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L5)
+Defined in: [util/error.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L5)
 
 ## Extends
 
@@ -22,7 +22,7 @@ Defined in: [util/error.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa
 
 > **new LiquidError**(`err`, `token`): `LiquidError`
 
-Defined in: [util/error.ts:10](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L10)
+Defined in: [util/error.ts:10](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L10)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [util/error.ts:10](https://github.com/chr33s/liquid/blob/80fa712acba
 
 > `abstract` `readonly` **code**: `string`
 
-Defined in: [util/error.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L6)
+Defined in: [util/error.ts:6](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L6)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [util/error.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa
 
 > **context**: `string` = `''`
 
-Defined in: [util/error.ts:8](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L8)
+Defined in: [util/error.ts:8](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L8)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [util/error.ts:8](https://github.com/chr33s/liquid/blob/80fa712acbaa
 
 > `optional` **originalError?**: `Error`
 
-Defined in: [util/error.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L9)
+Defined in: [util/error.ts:9](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L9)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [util/error.ts:9](https://github.com/chr33s/liquid/blob/80fa712acbaa
 
 > **token**: [`Token`](../wiki/Class.Token)
 
-Defined in: [util/error.ts:7](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L7)
+Defined in: [util/error.ts:7](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L7)
 
 ## Methods
 
@@ -80,7 +80,7 @@ Defined in: [util/error.ts:7](https://github.com/chr33s/liquid/blob/80fa712acbaa
 
 > `protected` **update**(): `void`
 
-Defined in: [util/error.ts:15](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L15)
+Defined in: [util/error.ts:15](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L15)
 
 #### Returns
 
@@ -92,7 +92,7 @@ Defined in: [util/error.ts:15](https://github.com/chr33s/liquid/blob/80fa712acba
 
 > `static` **is**(`obj`): `obj is LiquidError`
 
-Defined in: [util/error.ts:21](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/util/error.ts#L21)
+Defined in: [util/error.ts:21](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/error.ts#L21)
 
 #### Parameters
 

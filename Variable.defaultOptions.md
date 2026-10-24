@@ -4,4 +4,4 @@
 
 > `const` **defaultOptions**: [`NormalizedFullOptions`](../wiki/Internal.Interface.NormalizedFullOptions)
 
-Defined in: [liquid-options.ts:242](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/liquid-options.ts#L242)
+Defined in: [liquid-options.ts:242](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L242)

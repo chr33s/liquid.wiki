@@ -4,4 +4,4 @@
 
 > **TopLevelToken** = [`TagToken`](../wiki/Class.TagToken) \| [`OutputToken`](../wiki/Internal.Class.OutputToken) \| [`HTMLToken`](../wiki/Internal.Class.HTMLToken)
 
-Defined in: [tokens/top-level-token.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/tokens/top-level-token.ts#L5)
+Defined in: [tokens/top-level-token.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tokens/top-level-token.ts#L5)

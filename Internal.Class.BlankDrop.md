@@ -2,7 +2,7 @@
 
 # Class: BlankDrop
 
-Defined in: [drop/blank-drop.ts:4](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/blank-drop.ts#L4)
+Defined in: [drop/blank-drop.ts:4](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/blank-drop.ts#L4)
 
 ## Extends
 
@@ -32,7 +32,7 @@ Defined in: [drop/blank-drop.ts:4](https://github.com/chr33s/liquid/blob/80fa712
 
 > **equals**(`value`): `Generator`\<`unknown`, `boolean`, `any`\>
 
-Defined in: [drop/blank-drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/blank-drop.ts#L5)
+Defined in: [drop/blank-drop.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/blank-drop.ts#L5)
 
 #### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [drop/blank-drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712
 
 > **geq**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:16](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/empty-drop.ts#L16)
+Defined in: [drop/empty-drop.ts:16](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/empty-drop.ts#L16)
 
 #### Returns
 
@@ -70,7 +70,7 @@ Defined in: [drop/empty-drop.ts:16](https://github.com/chr33s/liquid/blob/80fa71
 
 > **gt**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:13](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/empty-drop.ts#L13)
+Defined in: [drop/empty-drop.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/empty-drop.ts#L13)
 
 #### Returns
 
@@ -86,7 +86,7 @@ Defined in: [drop/empty-drop.ts:13](https://github.com/chr33s/liquid/blob/80fa71
 
 > **leq**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:22](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/empty-drop.ts#L22)
+Defined in: [drop/empty-drop.ts:22](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/empty-drop.ts#L22)
 
 #### Returns
 
@@ -102,7 +102,7 @@ Defined in: [drop/empty-drop.ts:22](https://github.com/chr33s/liquid/blob/80fa71
 
 > **liquidMethodMissing**(`key`, `context`): `any`
 
-Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/drop.ts#L5)
+Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/drop.ts#L5)
 
 #### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4
 
 > **lt**(): `boolean`
 
-Defined in: [drop/empty-drop.ts:19](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/empty-drop.ts#L19)
+Defined in: [drop/empty-drop.ts:19](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/empty-drop.ts#L19)
 
 #### Returns
 
@@ -144,7 +144,7 @@ Defined in: [drop/empty-drop.ts:19](https://github.com/chr33s/liquid/blob/80fa71
 
 > **valueOf**(): `string`
 
-Defined in: [drop/empty-drop.ts:25](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/empty-drop.ts#L25)
+Defined in: [drop/empty-drop.ts:25](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/empty-drop.ts#L25)
 
 Returns the primitive value of the specified object.
 
@@ -162,7 +162,7 @@ Returns the primitive value of the specified object.
 
 > `static` **is**(`value`): `value is BlankDrop`
 
-Defined in: [drop/blank-drop.ts:11](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/blank-drop.ts#L11)
+Defined in: [drop/blank-drop.ts:11](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/blank-drop.ts#L11)
 
 #### Parameters
 

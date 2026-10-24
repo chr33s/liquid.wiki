@@ -2,7 +2,7 @@
 
 # Class: BlockDrop
 
-Defined in: [drop/block-drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/block-drop.ts#L5)
+Defined in: [drop/block-drop.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/block-drop.ts#L5)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [drop/block-drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712
 
 > **new BlockDrop**(`superBlockRender?`, `ctx?`): `BlockDrop`
 
-Defined in: [drop/block-drop.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/block-drop.ts#L6)
+Defined in: [drop/block-drop.ts:6](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/block-drop.ts#L6)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [drop/block-drop.ts:6](https://github.com/chr33s/liquid/blob/80fa712
 
 > **liquidMethodMissing**(`key`, `context`): `any`
 
-Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/drop.ts#L5)
+Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/drop.ts#L5)
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [drop/drop.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4
 
 > **super**(): `IterableIterator`\<`unknown`\>
 
-Defined in: [drop/block-drop.ts:17](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/drop/block-drop.ts#L17)
+Defined in: [drop/block-drop.ts:17](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/drop/block-drop.ts#L17)
 
 Provide parent access in child block by
 {{ block.super }}

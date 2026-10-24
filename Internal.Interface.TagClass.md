@@ -2,7 +2,7 @@
 
 # Interface: TagClass
 
-Defined in: [template/tag.ts:25](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L25)
+Defined in: [template/tag.ts:25](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L25)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [template/tag.ts:25](https://github.com/chr33s/liquid/blob/80fa712ac
 
 > **new TagClass**(`token`, `tokens`, `liquid`, `parser`): [`Tag`](../wiki/Class.Tag)
 
-Defined in: [template/tag.ts:29](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/template/tag.ts#L29)
+Defined in: [template/tag.ts:29](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L29)
 
 `parser` is the parser for this template. [Tag](../wiki/Class.Tag) does not store it; subclasses that need it take this fourth argument.
 

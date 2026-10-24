@@ -2,7 +2,7 @@
 
 # Interface: Cache\<T\>
 
-Defined in: [cache/cache.ts:3](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/cache/cache.ts#L3)
+Defined in: [cache/cache.ts:3](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/cache/cache.ts#L3)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [cache/cache.ts:3](https://github.com/chr33s/liquid/blob/80fa712acba
 
 > **read**(`key`): `T` \| `Promise`\<`T` \| `undefined`\> \| `undefined`
 
-Defined in: [cache/cache.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/cache/cache.ts#L5)
+Defined in: [cache/cache.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/cache/cache.ts#L5)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [cache/cache.ts:5](https://github.com/chr33s/liquid/blob/80fa712acba
 
 > **remove**(`key`): `void` \| `Promise`\<`void`\>
 
-Defined in: [cache/cache.ts:6](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/cache/cache.ts#L6)
+Defined in: [cache/cache.ts:6](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/cache/cache.ts#L6)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [cache/cache.ts:6](https://github.com/chr33s/liquid/blob/80fa712acba
 
 > **write**(`key`, `value`): `void` \| `Promise`\<`void`\>
 
-Defined in: [cache/cache.ts:4](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/cache/cache.ts#L4)
+Defined in: [cache/cache.ts:4](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/cache/cache.ts#L4)
 
 #### Parameters
 

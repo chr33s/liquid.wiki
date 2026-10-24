@@ -4,7 +4,7 @@
 
 > **ParseToken**\<`T`\> = (`token`, `remainTokens`) => [`Template`](../wiki/Interface.Template)
 
-Defined in: [parser/parse-stream.ts:5](https://github.com/chr33s/liquid/blob/80fa712acbaa4f741373a3cf19717cafe39db9f0/src/parser/parse-stream.ts#L5)
+Defined in: [parser/parse-stream.ts:5](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/parse-stream.ts#L5)
 
 ## Type Parameters
 
