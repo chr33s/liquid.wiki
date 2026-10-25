@@ -4,4 +4,4 @@
 
 > **KeyValuePair** = \[`string`?, [`ValueToken`](../wiki/TypeAlias.ValueToken)?\]
 
-Defined in: [parser/filter-arg.ts:4](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/filter-arg.ts#L4)
+Defined in: [parser/filter-arg.ts:4](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/filter-arg.ts#L4)

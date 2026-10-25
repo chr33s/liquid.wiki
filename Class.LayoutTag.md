@@ -2,7 +2,7 @@
 
 # Class: LayoutTag
 
-Defined in: [tags/layout.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/layout.ts#L13)
+Defined in: [tags/layout.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/layout.ts#L13)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tags/layout.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **new LayoutTag**(`token`, `remainTokens`, `liquid`, `parser`): `default`
 
-Defined in: [tags/layout.ts:19](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/layout.ts#L19)
+Defined in: [tags/layout.ts:19](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/layout.ts#L19)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [tags/layout.ts:19](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **liquid**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L13)
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L13)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d58
 
 > **name**: `string`
 
-Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L12)
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L12)
 
 #### Inherited from
 
@@ -72,7 +72,7 @@ Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/9c18a9d58
 
 > **token**: [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template-impl.ts#L2)
 
 #### Inherited from
 
@@ -84,7 +84,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
 
-Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/tag.ts#L14)
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L14)
 
 #### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/9c18a9d58
 
 > **arguments**(): [`Arguments`](../wiki/TypeAlias.Arguments)
 
-Defined in: [tags/layout.ts:78](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/layout.ts#L78)
+Defined in: [tags/layout.ts:78](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/layout.ts#L78)
 
 #### Returns
 
@@ -108,7 +108,7 @@ Defined in: [tags/layout.ts:78](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **children**(`partials`, `options?`): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [tags/layout.ts:69](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/layout.ts#L69)
+Defined in: [tags/layout.ts:69](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/layout.ts#L69)
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [tags/layout.ts:69](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **partialScope**(): [`PartialScope`](../wiki/Interface.PartialScope) \| `undefined`
 
-Defined in: [tags/layout.ts:83](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/layout.ts#L83)
+Defined in: [tags/layout.ts:83](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/layout.ts#L83)
 
 #### Returns
 
@@ -142,7 +142,7 @@ Defined in: [tags/layout.ts:83](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **render**(`ctx`, `emitter`): `Generator`\<`unknown`, `unknown`, `unknown`\>
 
-Defined in: [tags/layout.ts:27](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/tags/layout.ts#L27)
+Defined in: [tags/layout.ts:27](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/layout.ts#L27)
 
 #### Parameters
 

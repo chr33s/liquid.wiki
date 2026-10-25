@@ -4,7 +4,7 @@
 
 > **toPromise**\<`T`\>(`value`, `options?`): `Promise`\<`T`\>
 
-Defined in: [util/async.ts:11](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/async.ts#L11)
+Defined in: [util/async.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/async.ts#L11)
 
 ## Type Parameters
 

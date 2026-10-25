@@ -8,7 +8,6 @@
 - [BlockDrop](../wiki/Internal.Class.BlockDrop)
 - [DelimitedToken](../wiki/Internal.Class.DelimitedToken)
 - [EmptyDrop](../wiki/Internal.Class.EmptyDrop)
-- [FilterToken](../wiki/Internal.Class.FilterToken)
 - [HashToken](../wiki/Internal.Class.HashToken)
 - [HTML](../wiki/Internal.Class.HTML)
 - [HTMLToken](../wiki/Internal.Class.HTMLToken)

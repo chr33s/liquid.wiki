@@ -2,7 +2,7 @@
 
 # Class: Tokenizer
 
-Defined in: [parser/tokenizer.ts:41](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L41)
+Defined in: [parser/tokenizer.ts:41](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L41)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [parser/tokenizer.ts:41](https://github.com/chr33s/liquid/blob/9c18a
 
 > **new Tokenizer**(`input`, `operators?`, `file?`, `range?`, `groupedExpressions?`): `Tokenizer`
 
-Defined in: [parser/tokenizer.ts:49](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L49)
+Defined in: [parser/tokenizer.ts:49](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L49)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [parser/tokenizer.ts:49](https://github.com/chr33s/liquid/blob/9c18a
 
 > `optional` **file?**: `string`
 
-Defined in: [parser/tokenizer.ts:52](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L52)
+Defined in: [parser/tokenizer.ts:52](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L52)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [parser/tokenizer.ts:52](https://github.com/chr33s/liquid/blob/9c18a
 
 > **groupedExpressions**: `boolean`
 
-Defined in: [parser/tokenizer.ts:44](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L44)
+Defined in: [parser/tokenizer.ts:44](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L44)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [parser/tokenizer.ts:44](https://github.com/chr33s/liquid/blob/9c18a
 
 > **input**: `string`
 
-Defined in: [parser/tokenizer.ts:50](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L50)
+Defined in: [parser/tokenizer.ts:50](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L50)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [parser/tokenizer.ts:50](https://github.com/chr33s/liquid/blob/9c18a
 
 > **N**: `number`
 
-Defined in: [parser/tokenizer.ts:43](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L43)
+Defined in: [parser/tokenizer.ts:43](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L43)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [parser/tokenizer.ts:43](https://github.com/chr33s/liquid/blob/9c18a
 
 > **p**: `number`
 
-Defined in: [parser/tokenizer.ts:42](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L42)
+Defined in: [parser/tokenizer.ts:42](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L42)
 
 ## Methods
 
@@ -84,7 +84,7 @@ Defined in: [parser/tokenizer.ts:42](https://github.com/chr33s/liquid/blob/9c18a
 
 > **advance**(`step?`): `void`
 
-Defined in: [parser/tokenizer.ts:335](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L335)
+Defined in: [parser/tokenizer.ts:335](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L335)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [parser/tokenizer.ts:335](https://github.com/chr33s/liquid/blob/9c18
 
 > **assert**(`pred`, `msg`, `pos?`): `void`
 
-Defined in: [parser/tokenizer.ts:271](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L271)
+Defined in: [parser/tokenizer.ts:271](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L271)
 
 #### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [parser/tokenizer.ts:271](https://github.com/chr33s/liquid/blob/9c18
 
 > **end**(): `boolean`
 
-Defined in: [parser/tokenizer.ts:339](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L339)
+Defined in: [parser/tokenizer.ts:339](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L339)
 
 #### Returns
 
@@ -140,7 +140,7 @@ Defined in: [parser/tokenizer.ts:339](https://github.com/chr33s/liquid/blob/9c18
 
 > **error**(`msg`, `pos?`): [`TokenizationError`](../wiki/Class.TokenizationError)
 
-Defined in: [parser/tokenizer.ts:267](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L267)
+Defined in: [parser/tokenizer.ts:267](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L267)
 
 #### Parameters
 
@@ -162,7 +162,7 @@ Defined in: [parser/tokenizer.ts:267](https://github.com/chr33s/liquid/blob/9c18
 
 > **match**(`word`): `boolean`
 
-Defined in: [parser/tokenizer.ts:491](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L491)
+Defined in: [parser/tokenizer.ts:491](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L491)
 
 #### Parameters
 
@@ -180,7 +180,7 @@ Defined in: [parser/tokenizer.ts:491](https://github.com/chr33s/liquid/blob/9c18
 
 > **matchTrie**\<`T`\>(`trie`): `number`
 
-Defined in: [parser/tokenizer.ts:88](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L88)
+Defined in: [parser/tokenizer.ts:88](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L88)
 
 #### Type Parameters
 
@@ -204,7 +204,7 @@ Defined in: [parser/tokenizer.ts:88](https://github.com/chr33s/liquid/blob/9c18a
 
 > **peek**(`n?`): `string`
 
-Defined in: [parser/tokenizer.ts:509](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L509)
+Defined in: [parser/tokenizer.ts:509](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L509)
 
 #### Parameters
 
@@ -222,7 +222,7 @@ Defined in: [parser/tokenizer.ts:509](https://github.com/chr33s/liquid/blob/9c18
 
 > **peekType**(`n?`): `number`
 
-Defined in: [parser/tokenizer.ts:505](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L505)
+Defined in: [parser/tokenizer.ts:505](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L505)
 
 #### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [parser/tokenizer.ts:505](https://github.com/chr33s/liquid/blob/9c18
 
 > **read**(): `string`
 
-Defined in: [parser/tokenizer.ts:342](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L342)
+Defined in: [parser/tokenizer.ts:342](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L342)
 
 #### Returns
 
@@ -252,7 +252,7 @@ Defined in: [parser/tokenizer.ts:342](https://github.com/chr33s/liquid/blob/9c18
 
 > **readEndrawOrRawContent**(`options`): [`TagToken`](../wiki/Class.TagToken) \| [`HTMLToken`](../wiki/Internal.Class.HTMLToken)
 
-Defined in: [parser/tokenizer.ts:217](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L217)
+Defined in: [parser/tokenizer.ts:217](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L217)
 
 #### Parameters
 
@@ -270,7 +270,7 @@ Defined in: [parser/tokenizer.ts:217](https://github.com/chr33s/liquid/blob/9c18
 
 > **readExpression**(): [`Expression`](../wiki/Class.Expression)
 
-Defined in: [parser/tokenizer.ts:63](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L63)
+Defined in: [parser/tokenizer.ts:63](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L63)
 
 #### Returns
 
@@ -282,7 +282,7 @@ Defined in: [parser/tokenizer.ts:63](https://github.com/chr33s/liquid/blob/9c18a
 
 > **readExpressionTokens**(): `IterableIterator`\<[`Token`](../wiki/Class.Token)\>
 
-Defined in: [parser/tokenizer.ts:67](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L67)
+Defined in: [parser/tokenizer.ts:67](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L67)
 
 #### Returns
 
@@ -294,7 +294,7 @@ Defined in: [parser/tokenizer.ts:67](https://github.com/chr33s/liquid/blob/9c18a
 
 > **readFileNameTemplate**(`options`): `IterableIterator`\<[`TopLevelToken`](../wiki/TypeAlias.TopLevelToken)\>
 
-Defined in: [parser/tokenizer.ts:481](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L481)
+Defined in: [parser/tokenizer.ts:481](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L481)
 
 #### Parameters
 
@@ -310,13 +310,13 @@ Defined in: [parser/tokenizer.ts:481](https://github.com/chr33s/liquid/blob/9c18
 
 ### readFilter()
 
-> **readFilter**(): [`FilterToken`](../wiki/Internal.Class.FilterToken) \| `null`
+> **readFilter**(): [`FilterToken`](../wiki/Interface.FilterToken) \| `null`
 
-Defined in: [parser/tokenizer.ts:116](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L116)
+Defined in: [parser/tokenizer.ts:116](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L116)
 
 #### Returns
 
-[`FilterToken`](../wiki/Internal.Class.FilterToken) \| `null`
+[`FilterToken`](../wiki/Interface.FilterToken) \| `null`
 
 ***
 
@@ -324,7 +324,7 @@ Defined in: [parser/tokenizer.ts:116](https://github.com/chr33s/liquid/blob/9c18
 
 > **readFilterArg**(): [`FilterArg`](../wiki/Internal.TypeAlias.FilterArg) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:146](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L146)
+Defined in: [parser/tokenizer.ts:146](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L146)
 
 #### Returns
 
@@ -336,7 +336,7 @@ Defined in: [parser/tokenizer.ts:146](https://github.com/chr33s/liquid/blob/9c18
 
 > **readFilteredValue**(): [`FilteredValueToken`](../wiki/Interface.FilteredValueToken)
 
-Defined in: [parser/tokenizer.ts:98](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L98)
+Defined in: [parser/tokenizer.ts:98](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L98)
 
 #### Returns
 
@@ -346,13 +346,13 @@ Defined in: [parser/tokenizer.ts:98](https://github.com/chr33s/liquid/blob/9c18a
 
 ### readFilters()
 
-> **readFilters**(): [`FilterToken`](../wiki/Internal.Class.FilterToken)[]
+> **readFilters**(): [`FilterToken`](../wiki/Interface.FilterToken)[]
 
-Defined in: [parser/tokenizer.ts:105](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L105)
+Defined in: [parser/tokenizer.ts:105](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L105)
 
 #### Returns
 
-[`FilterToken`](../wiki/Internal.Class.FilterToken)[]
+[`FilterToken`](../wiki/Interface.FilterToken)[]
 
 ***
 
@@ -360,7 +360,7 @@ Defined in: [parser/tokenizer.ts:105](https://github.com/chr33s/liquid/blob/9c18
 
 > **readGroupOrRange**(): [`RangeToken`](../wiki/Interface.RangeToken) \| [`FilteredValueToken`](../wiki/Interface.FilteredValueToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:432](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L432)
+Defined in: [parser/tokenizer.ts:432](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L432)
 
 #### Returns
 
@@ -372,7 +372,7 @@ Defined in: [parser/tokenizer.ts:432](https://github.com/chr33s/liquid/blob/9c18
 
 > **readHash**(`jekyllStyle?`): [`HashToken`](../wiki/Internal.Class.HashToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:314](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L314)
+Defined in: [parser/tokenizer.ts:314](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L314)
 
 #### Parameters
 
@@ -390,7 +390,7 @@ Defined in: [parser/tokenizer.ts:314](https://github.com/chr33s/liquid/blob/9c18
 
 > **readHashes**(`jekyllStyle?`): [`HashToken`](../wiki/Internal.Class.HashToken)[]
 
-Defined in: [parser/tokenizer.ts:305](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L305)
+Defined in: [parser/tokenizer.ts:305](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L305)
 
 #### Parameters
 
@@ -408,7 +408,7 @@ Defined in: [parser/tokenizer.ts:305](https://github.com/chr33s/liquid/blob/9c18
 
 > **readHTMLToken**(`stopStrings`): [`HTMLToken`](../wiki/Internal.Class.HTMLToken)
 
-Defined in: [parser/tokenizer.ts:174](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L174)
+Defined in: [parser/tokenizer.ts:174](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L174)
 
 #### Parameters
 
@@ -426,7 +426,7 @@ Defined in: [parser/tokenizer.ts:174](https://github.com/chr33s/liquid/blob/9c18
 
 > **readIdentifier**(): [`IdentifierToken`](../wiki/Internal.Class.IdentifierToken)
 
-Defined in: [parser/tokenizer.ts:286](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L286)
+Defined in: [parser/tokenizer.ts:286](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L286)
 
 #### Returns
 
@@ -438,7 +438,7 @@ Defined in: [parser/tokenizer.ts:286](https://github.com/chr33s/liquid/blob/9c18
 
 > **readLiquidTagToken**(`options`): [`LiquidTagToken`](../wiki/Internal.Class.LiquidTagToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:257](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L257)
+Defined in: [parser/tokenizer.ts:257](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L257)
 
 #### Parameters
 
@@ -456,7 +456,7 @@ Defined in: [parser/tokenizer.ts:257](https://github.com/chr33s/liquid/blob/9c18
 
 > **readLiquidTagTokens**(`options?`): [`LiquidTagToken`](../wiki/Internal.Class.LiquidTagToken)[]
 
-Defined in: [parser/tokenizer.ts:248](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L248)
+Defined in: [parser/tokenizer.ts:248](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L248)
 
 #### Parameters
 
@@ -474,7 +474,7 @@ Defined in: [parser/tokenizer.ts:248](https://github.com/chr33s/liquid/blob/9c18
 
 > **readLiteral**(): [`LiteralToken`](../wiki/Interface.LiteralToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:423](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L423)
+Defined in: [parser/tokenizer.ts:423](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L423)
 
 #### Returns
 
@@ -486,7 +486,7 @@ Defined in: [parser/tokenizer.ts:423](https://github.com/chr33s/liquid/blob/9c18
 
 > **readNonEmptyIdentifier**(): [`IdentifierToken`](../wiki/Internal.Class.IdentifierToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:293](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L293)
+Defined in: [parser/tokenizer.ts:293](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L293)
 
 #### Returns
 
@@ -498,7 +498,7 @@ Defined in: [parser/tokenizer.ts:293](https://github.com/chr33s/liquid/blob/9c18
 
 > **readNumber**(): [`NumberToken`](../wiki/Interface.NumberToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:400](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L400)
+Defined in: [parser/tokenizer.ts:400](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L400)
 
 #### Returns
 
@@ -510,7 +510,7 @@ Defined in: [parser/tokenizer.ts:400](https://github.com/chr33s/liquid/blob/9c18
 
 > **readOperator**(): [`OperatorToken`](../wiki/Internal.Class.OperatorToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:82](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L82)
+Defined in: [parser/tokenizer.ts:82](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L82)
 
 #### Returns
 
@@ -522,7 +522,7 @@ Defined in: [parser/tokenizer.ts:82](https://github.com/chr33s/liquid/blob/9c18a
 
 > **readOutputToken**(`options?`): [`OutputToken`](../wiki/Internal.Class.OutputToken)
 
-Defined in: [parser/tokenizer.ts:207](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L207)
+Defined in: [parser/tokenizer.ts:207](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L207)
 
 #### Parameters
 
@@ -540,7 +540,7 @@ Defined in: [parser/tokenizer.ts:207](https://github.com/chr33s/liquid/blob/9c18
 
 > **readQuoted**(): [`QuotedToken`](../wiki/Interface.QuotedToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:466](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L466)
+Defined in: [parser/tokenizer.ts:466](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L466)
 
 #### Returns
 
@@ -552,7 +552,7 @@ Defined in: [parser/tokenizer.ts:466](https://github.com/chr33s/liquid/blob/9c18
 
 > **readScopeValue**(): [`ValueToken`](../wiki/TypeAlias.ValueToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:362](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L362)
+Defined in: [parser/tokenizer.ts:362](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L362)
 
 #### Returns
 
@@ -564,7 +564,7 @@ Defined in: [parser/tokenizer.ts:362](https://github.com/chr33s/liquid/blob/9c18
 
 > **readTagName**(): `string`
 
-Defined in: [parser/tokenizer.ts:298](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L298)
+Defined in: [parser/tokenizer.ts:298](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L298)
 
 #### Returns
 
@@ -576,7 +576,7 @@ Defined in: [parser/tokenizer.ts:298](https://github.com/chr33s/liquid/blob/9c18
 
 > **readTagToken**(`options`): [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [parser/tokenizer.ts:183](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L183)
+Defined in: [parser/tokenizer.ts:183](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L183)
 
 #### Parameters
 
@@ -594,7 +594,7 @@ Defined in: [parser/tokenizer.ts:183](https://github.com/chr33s/liquid/blob/9c18
 
 > **readTo**(`end`): `number`
 
-Defined in: [parser/tokenizer.ts:345](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L345)
+Defined in: [parser/tokenizer.ts:345](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L345)
 
 #### Parameters
 
@@ -612,7 +612,7 @@ Defined in: [parser/tokenizer.ts:345](https://github.com/chr33s/liquid/blob/9c18
 
 > **readToDelimiter**(`delimiter`, `respectQuoted?`): `number`
 
-Defined in: [parser/tokenizer.ts:194](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L194)
+Defined in: [parser/tokenizer.ts:194](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L194)
 
 #### Parameters
 
@@ -634,7 +634,7 @@ Defined in: [parser/tokenizer.ts:194](https://github.com/chr33s/liquid/blob/9c18
 
 > **readTopLevelToken**(`options`): [`TopLevelToken`](../wiki/TypeAlias.TopLevelToken)
 
-Defined in: [parser/tokenizer.ts:166](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L166)
+Defined in: [parser/tokenizer.ts:166](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L166)
 
 #### Parameters
 
@@ -652,7 +652,7 @@ Defined in: [parser/tokenizer.ts:166](https://github.com/chr33s/liquid/blob/9c18
 
 > **readTopLevelTokens**(`options?`): [`TopLevelToken`](../wiki/TypeAlias.TopLevelToken)[]
 
-Defined in: [parser/tokenizer.ts:156](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L156)
+Defined in: [parser/tokenizer.ts:156](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L156)
 
 #### Parameters
 
@@ -670,7 +670,7 @@ Defined in: [parser/tokenizer.ts:156](https://github.com/chr33s/liquid/blob/9c18
 
 > **readValue**(): [`ValueToken`](../wiki/TypeAlias.ValueToken) \| `undefined`
 
-Defined in: [parser/tokenizer.ts:353](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L353)
+Defined in: [parser/tokenizer.ts:353](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L353)
 
 #### Returns
 
@@ -682,7 +682,7 @@ Defined in: [parser/tokenizer.ts:353](https://github.com/chr33s/liquid/blob/9c18
 
 > **readValueOrThrow**(): [`ValueToken`](../wiki/TypeAlias.ValueToken)
 
-Defined in: [parser/tokenizer.ts:460](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L460)
+Defined in: [parser/tokenizer.ts:460](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L460)
 
 #### Returns
 
@@ -694,7 +694,7 @@ Defined in: [parser/tokenizer.ts:460](https://github.com/chr33s/liquid/blob/9c18
 
 > **readWord**(): [`IdentifierToken`](../wiki/Internal.Class.IdentifierToken)
 
-Defined in: [parser/tokenizer.ts:282](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L282)
+Defined in: [parser/tokenizer.ts:282](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L282)
 
 #### Returns
 
@@ -710,7 +710,7 @@ use #readIdentifier instead
 
 > **remaining**(): `string`
 
-Defined in: [parser/tokenizer.ts:331](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L331)
+Defined in: [parser/tokenizer.ts:331](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L331)
 
 #### Returns
 
@@ -722,7 +722,7 @@ Defined in: [parser/tokenizer.ts:331](https://github.com/chr33s/liquid/blob/9c18
 
 > **rmatch**(`pattern`): `boolean`
 
-Defined in: [parser/tokenizer.ts:498](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L498)
+Defined in: [parser/tokenizer.ts:498](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L498)
 
 #### Parameters
 
@@ -740,7 +740,7 @@ Defined in: [parser/tokenizer.ts:498](https://github.com/chr33s/liquid/blob/9c18
 
 > **skipBlank**(): `void`
 
-Defined in: [parser/tokenizer.ts:513](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L513)
+Defined in: [parser/tokenizer.ts:513](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L513)
 
 #### Returns
 
@@ -752,7 +752,7 @@ Defined in: [parser/tokenizer.ts:513](https://github.com/chr33s/liquid/blob/9c18
 
 > **snapshot**(`begin?`): `string`
 
-Defined in: [parser/tokenizer.ts:275](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/parser/tokenizer.ts#L275)
+Defined in: [parser/tokenizer.ts:275](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/tokenizer.ts#L275)
 
 #### Parameters
 

@@ -4,4 +4,4 @@
 
 > `const` **filters**: `Record`\<`string`, [`FilterImplOptions`](../wiki/TypeAlias.FilterImplOptions)\>
 
-Defined in: [filters/index.ts:12](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/filters/index.ts#L12)
+Defined in: [filters/index.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/filters/index.ts#L12)

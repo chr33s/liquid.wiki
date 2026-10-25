@@ -2,7 +2,7 @@
 
 # Class: Liquid
 
-Defined in: [liquid.ts:39](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L39)
+Defined in: [liquid.ts:39](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L39)
 
 Liquid template engine.
 
@@ -18,7 +18,7 @@ Rendering the same [Context](../wiki/Class.Context) again is not a retry: `assig
 
 > **new Liquid**(`opts?`): `Liquid`
 
-Defined in: [liquid.ts:53](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L53)
+Defined in: [liquid.ts:53](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L53)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [liquid.ts:53](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > `readonly` **filters**: `Record`\<`string`, [`FilterImplOptions`](../wiki/TypeAlias.FilterImplOptions)\>
 
-Defined in: [liquid.ts:49](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L49)
+Defined in: [liquid.ts:49](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L49)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [liquid.ts:49](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > `readonly` **options**: [`NormalizedFullOptions`](../wiki/Internal.Interface.NormalizedFullOptions)
 
-Defined in: [liquid.ts:42](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L42)
+Defined in: [liquid.ts:42](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L42)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [liquid.ts:42](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > `readonly` **parser**: [`Parser`](../wiki/Class.Parser)
 
-Defined in: [liquid.ts:48](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L48)
+Defined in: [liquid.ts:48](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L48)
 
 #### Deprecated
 
@@ -64,7 +64,7 @@ will be removed. Custom tags receive the parser as the fourth constructor argume
 
 > `readonly` **pendingLoads**: `Map`\<`string`, `Promise`\<[`Template`](../wiki/Interface.Template)[]\>\>
 
-Defined in: [liquid.ts:41](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L41)
+Defined in: [liquid.ts:41](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L41)
 
 **`Internal`**
 
@@ -74,7 +74,7 @@ Defined in: [liquid.ts:41](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > `readonly` **renderer**: [`Render`](../wiki/Internal.Class.Render)
 
-Defined in: [liquid.ts:44](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L44)
+Defined in: [liquid.ts:44](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L44)
 
 Unstable. Not part of the supported caller or extension API.
 
@@ -84,7 +84,7 @@ Unstable. Not part of the supported caller or extension API.
 
 > `readonly` **tags**: `Record`\<`string`, [`TagClass`](../wiki/Internal.Interface.TagClass)\>
 
-Defined in: [liquid.ts:50](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L50)
+Defined in: [liquid.ts:50](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L50)
 
 ## Methods
 
@@ -92,7 +92,7 @@ Defined in: [liquid.ts:50](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > **\_evalValue**(`str`, `scope?`, `options?`): `IterableIterator`\<`any`\>
 
-Defined in: [liquid.ts:135](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L135)
+Defined in: [liquid.ts:135](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L135)
 
 Extension protocol. Generator form of `evalValue`.
 
@@ -120,7 +120,7 @@ Extension protocol. Generator form of `evalValue`.
 
 > **\_parseAndRender**(`html`, `scope`, `renderOptions`): `IterableIterator`\<`any`\>
 
-Defined in: [liquid.ts:85](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L85)
+Defined in: [liquid.ts:85](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L85)
 
 Extension protocol. Generator form of `parseAndRender`.
 
@@ -148,7 +148,7 @@ Extension protocol. Generator form of `parseAndRender`.
 
 > **\_parseFile**(`file`, `lookupType?`, `currentFile?`, `options?`): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[], [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [liquid.ts:106](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L106)
+Defined in: [liquid.ts:106](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L106)
 
 Extension protocol. Generator form of `parseFile`.
 
@@ -180,7 +180,7 @@ Extension protocol. Generator form of `parseFile`.
 
 > **\_parseLayoutFile**(`file`, `currentFile?`, `options?`): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[], [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [liquid.ts:102](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L102)
+Defined in: [liquid.ts:102](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L102)
 
 Extension protocol. Generator form of parsing a layout.
 
@@ -208,7 +208,7 @@ Extension protocol. Generator form of parsing a layout.
 
 > **\_parsePartialFile**(`file`, `currentFile?`, `options?`): `Generator`\<`unknown`, [`Template`](../wiki/Interface.Template)[], [`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [liquid.ts:98](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L98)
+Defined in: [liquid.ts:98](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L98)
 
 Extension protocol. Generator form of parsing a partial.
 
@@ -236,7 +236,7 @@ Extension protocol. Generator form of parsing a partial.
 
 > **\_render**(`tpl`, `scope`, `renderOptions?`, `emitter?`): `IterableIterator`\<`any`\>
 
-Defined in: [liquid.ts:66](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L66)
+Defined in: [liquid.ts:66](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L66)
 
 Extension protocol. Generator form of `render`.
 
@@ -268,7 +268,7 @@ Extension protocol. Generator form of `render`.
 
 > **\_renderFile**(`file`, `ctx`, `renderFileOptions`): `Generator`\<`any`\>
 
-Defined in: [liquid.ts:113](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L113)
+Defined in: [liquid.ts:113](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L113)
 
 Extension protocol. Generator form of `renderFile`.
 
@@ -296,7 +296,7 @@ Extension protocol. Generator form of `renderFile`.
 
 > **analyze**(`template`, `options?`): `Promise`\<[`StaticAnalysis`](../wiki/Interface.StaticAnalysis)\>
 
-Defined in: [liquid.ts:264](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L264)
+Defined in: [liquid.ts:264](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L264)
 
 Analysis contract. `variables`, `fullVariables`, `variableSegments`, `globalVariables`, `globalFullVariables`, and `globalVariableSegments` are projections of this result.
 
@@ -320,7 +320,7 @@ Analysis contract. `variables`, `fullVariables`, `variableSegments`, `globalVari
 
 > **evalValue**(`str`, `scope?`, `options?`): `Promise`\<`unknown`\>
 
-Defined in: [liquid.ts:141](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L141)
+Defined in: [liquid.ts:141](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L141)
 
 #### Parameters
 
@@ -346,7 +346,7 @@ Defined in: [liquid.ts:141](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **express**(): (`this`, `filePath`, `ctx`, `callback`) => `void`
 
-Defined in: [liquid.ts:235](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L235)
+Defined in: [liquid.ts:235](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L235)
 
 Express view callback. The first call prepends that view's `root` onto this engine's `root`, `layouts`, and `partials`.
 Later renders on this engine, including `renderFile()`, use those paths. The object passed to the constructor is not modified.
@@ -361,7 +361,7 @@ Later renders on this engine, including `renderFile()`, use those paths. The obj
 
 > **fullVariables**(`template`, `options?`): `Promise`\<`string`[]\>
 
-Defined in: [liquid.ts:293](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L293)
+Defined in: [liquid.ts:293](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L293)
 
 Return an array of all variables including their properties/paths.
 
@@ -385,7 +385,7 @@ Return an array of all variables including their properties/paths.
 
 > **globalFullVariables**(`template`, `options?`): `Promise`\<`string`[]\>
 
-Defined in: [liquid.ts:313](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L313)
+Defined in: [liquid.ts:313](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L313)
 
 Return an array of all expected context variables including their properties/paths.
 
@@ -409,7 +409,7 @@ Return an array of all expected context variables including their properties/pat
 
 > **globalVariables**(`template`, `options?`): `Promise`\<`string`[]\>
 
-Defined in: [liquid.ts:308](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L308)
+Defined in: [liquid.ts:308](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L308)
 
 Return an array of all expected context variables without their properties.
 
@@ -433,7 +433,7 @@ Return an array of all expected context variables without their properties.
 
 > **globalVariableSegments**(`template`, `options?`): `Promise`\<[`SegmentArray`](../wiki/Internal.TypeAlias.SegmentArray)[]\>
 
-Defined in: [liquid.ts:322](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L322)
+Defined in: [liquid.ts:322](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L322)
 
 Return an array of all expected context variables, each as an array of properties/segments.
 
@@ -457,7 +457,7 @@ Return an array of all expected context variables, each as an array of propertie
 
 > **parse**(`html`, `filepath?`): [`Template`](../wiki/Interface.Template)[]
 
-Defined in: [liquid.ts:60](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L60)
+Defined in: [liquid.ts:60](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L60)
 
 #### Parameters
 
@@ -479,7 +479,7 @@ Defined in: [liquid.ts:60](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > **parseAndAnalyze**(`html`, `filename?`, `options?`): `Promise`\<[`StaticAnalysis`](../wiki/Interface.StaticAnalysis)\>
 
-Defined in: [liquid.ts:268](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L268)
+Defined in: [liquid.ts:268](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L268)
 
 #### Parameters
 
@@ -505,7 +505,7 @@ Defined in: [liquid.ts:268](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **parseAndRender**(`html`, `scope?`, `renderOptions?`): `Promise`\<`string`\>
 
-Defined in: [liquid.ts:93](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L93)
+Defined in: [liquid.ts:93](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L93)
 
 #### Parameters
 
@@ -531,7 +531,7 @@ Defined in: [liquid.ts:93](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > **parseFile**(`file`, `lookupType?`, `options?`): `Promise`\<[`Template`](../wiki/Interface.Template)[]\>
 
-Defined in: [liquid.ts:109](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L109)
+Defined in: [liquid.ts:109](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L109)
 
 #### Parameters
 
@@ -557,7 +557,7 @@ Defined in: [liquid.ts:109](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **plugin**(`plugin`): `void`
 
-Defined in: [liquid.ts:228](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L228)
+Defined in: [liquid.ts:228](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L228)
 
 #### Parameters
 
@@ -575,7 +575,7 @@ Defined in: [liquid.ts:228](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **registerFilter**(`name`, `filter`): `void`
 
-Defined in: [liquid.ts:216](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L216)
+Defined in: [liquid.ts:216](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L216)
 
 #### Parameters
 
@@ -597,7 +597,7 @@ Defined in: [liquid.ts:216](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **registerTag**(`name`, `tag`): `void`
 
-Defined in: [liquid.ts:222](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L222)
+Defined in: [liquid.ts:222](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L222)
 
 #### Parameters
 
@@ -619,7 +619,7 @@ Defined in: [liquid.ts:222](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **render**(`tpl`, `scope?`, `renderOptions?`): `Promise`\<`string`\>
 
-Defined in: [liquid.ts:80](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L80)
+Defined in: [liquid.ts:80](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L80)
 
 #### Parameters
 
@@ -645,7 +645,7 @@ Defined in: [liquid.ts:80](https://github.com/chr33s/liquid/blob/9c18a9d58129349
 
 > **renderFile**(`file`, `ctx?`, `renderFileOptions?`): `Promise`\<`string`\>
 
-Defined in: [liquid.ts:126](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L126)
+Defined in: [liquid.ts:126](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L126)
 
 #### Parameters
 
@@ -671,7 +671,7 @@ Defined in: [liquid.ts:126](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **renderFileToStream**(`file`, `scope?`, `options?`): `Promise`\<`ReadableStream`\<`string`\>\>
 
-Defined in: [liquid.ts:197](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L197)
+Defined in: [liquid.ts:197](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L197)
 
 #### Parameters
 
@@ -697,7 +697,7 @@ Defined in: [liquid.ts:197](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **renderToStream**(`templates`, `scope?`, `options?`): `ReadableStream`\<`string`\>
 
-Defined in: [liquid.ts:154](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L154)
+Defined in: [liquid.ts:154](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L154)
 
 #### Parameters
 
@@ -723,7 +723,7 @@ Defined in: [liquid.ts:154](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **unregisterFilter**(`name`): `void`
 
-Defined in: [liquid.ts:219](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L219)
+Defined in: [liquid.ts:219](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L219)
 
 #### Parameters
 
@@ -741,7 +741,7 @@ Defined in: [liquid.ts:219](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **unregisterTag**(`name`): `void`
 
-Defined in: [liquid.ts:225](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L225)
+Defined in: [liquid.ts:225](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L225)
 
 #### Parameters
 
@@ -759,7 +759,7 @@ Defined in: [liquid.ts:225](https://github.com/chr33s/liquid/blob/9c18a9d5812934
 
 > **variables**(`template`, `options?`): `Promise`\<`string`[]\>
 
-Defined in: [liquid.ts:288](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L288)
+Defined in: [liquid.ts:288](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L288)
 
 Return an array of all variables without their properties.
 
@@ -783,7 +783,7 @@ Return an array of all variables without their properties.
 
 > **variableSegments**(`template`, `options?`): `Promise`\<[`SegmentArray`](../wiki/Internal.TypeAlias.SegmentArray)[]\>
 
-Defined in: [liquid.ts:299](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid.ts#L299)
+Defined in: [liquid.ts:299](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid.ts#L299)
 
 Return an array of all variables, each as an array of properties/segments.
 

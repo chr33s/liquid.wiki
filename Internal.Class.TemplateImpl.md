@@ -2,7 +2,7 @@
 
 # Abstract Class: TemplateImpl\<T\>
 
-Defined in: [template/template-impl.ts:1](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/template-impl.ts#L1)
+Defined in: [template/template-impl.ts:1](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template-impl.ts#L1)
 
 ## Extended by
 
@@ -22,7 +22,7 @@ Defined in: [template/template-impl.ts:1](https://github.com/chr33s/liquid/blob/
 
 > **new TemplateImpl**\<`T`\>(`token`): `TemplateImpl`\<`T`\>
 
-Defined in: [template/template-impl.ts:3](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/template-impl.ts#L3)
+Defined in: [template/template-impl.ts:3](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template-impl.ts#L3)
 
 #### Parameters
 
@@ -40,4 +40,4 @@ Defined in: [template/template-impl.ts:3](https://github.com/chr33s/liquid/blob/
 
 > **token**: `T`
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template-impl.ts#L2)

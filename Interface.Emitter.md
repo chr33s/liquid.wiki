@@ -2,7 +2,7 @@
 
 # Interface: Emitter
 
-Defined in: [emitters/emitter.ts:1](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/emitters/emitter.ts#L1)
+Defined in: [emitters/emitter.ts:1](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/emitters/emitter.ts#L1)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [emitters/emitter.ts:1](https://github.com/chr33s/liquid/blob/9c18a9
 
 > **buffer**: `string`
 
-Defined in: [emitters/emitter.ts:10](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/emitters/emitter.ts#L10)
+Defined in: [emitters/emitter.ts:10](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/emitters/emitter.ts#L10)
 
 Buffered string
 
@@ -20,7 +20,7 @@ Buffered string
 
 > **write**(`html`): `void` \| `Promise`\<`void`\>
 
-Defined in: [emitters/emitter.ts:6](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/emitters/emitter.ts#L6)
+Defined in: [emitters/emitter.ts:6](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/emitters/emitter.ts#L6)
 
 Write a html value into emitter
 

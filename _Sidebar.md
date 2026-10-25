@@ -84,6 +84,7 @@
 - [PropertyAccessToken](../wiki/Interface.PropertyAccessToken)
 - [NumberToken](../wiki/Interface.NumberToken)
 - [FilteredValueToken](../wiki/Interface.FilteredValueToken)
+- [FilterToken](../wiki/Interface.FilterToken)
 - [LiquidOptions](../wiki/Interface.LiquidOptions)
 - [RenderOptions](../wiki/Interface.RenderOptions)
 - [RenderFileOptions](../wiki/Interface.RenderFileOptions)

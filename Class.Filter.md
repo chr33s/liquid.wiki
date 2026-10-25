@@ -2,7 +2,7 @@
 
 # Class: Filter
 
-Defined in: [template/filter.ts:9](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L9)
+Defined in: [template/filter.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L9)
 
 ## Constructors
 
@@ -10,13 +10,13 @@ Defined in: [template/filter.ts:9](https://github.com/chr33s/liquid/blob/9c18a9d
 
 > **new Filter**(`token`, `options`, `liquid`): `Filter`
 
-Defined in: [template/filter.ts:18](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L18)
+Defined in: [template/filter.ts:18](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L18)
 
 #### Parameters
 
 ##### token
 
-[`FilterToken`](../wiki/Internal.Class.FilterToken)
+[`FilterToken`](../wiki/Interface.FilterToken)
 
 ##### options
 
@@ -36,7 +36,7 @@ Defined in: [template/filter.ts:18](https://github.com/chr33s/liquid/blob/9c18a9
 
 > **args**: [`FilterArg`](../wiki/Internal.TypeAlias.FilterArg)[]
 
-Defined in: [template/filter.ts:11](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L11)
+Defined in: [template/filter.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L11)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [template/filter.ts:11](https://github.com/chr33s/liquid/blob/9c18a9
 
 > `readonly` **lenient**: `boolean`
 
-Defined in: [template/filter.ts:13](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L13)
+Defined in: [template/filter.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L13)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [template/filter.ts:13](https://github.com/chr33s/liquid/blob/9c18a9
 
 > **name**: `string`
 
-Defined in: [template/filter.ts:10](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L10)
+Defined in: [template/filter.ts:10](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L10)
 
 ***
 
@@ -60,7 +60,15 @@ Defined in: [template/filter.ts:10](https://github.com/chr33s/liquid/blob/9c18a9
 
 > `readonly` **raw**: `boolean`
 
-Defined in: [template/filter.ts:12](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L12)
+Defined in: [template/filter.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L12)
+
+***
+
+### token
+
+> `readonly` **token**: [`FilterToken`](../wiki/Interface.FilterToken)
+
+Defined in: [template/filter.ts:16](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L16)
 
 ## Methods
 
@@ -68,7 +76,7 @@ Defined in: [template/filter.ts:12](https://github.com/chr33s/liquid/blob/9c18a9
 
 > **render**(`value`, `context`): `IterableIterator`\<`unknown`\>
 
-Defined in: [template/filter.ts:27](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/template/filter.ts#L27)
+Defined in: [template/filter.ts:27](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/filter.ts#L27)
 
 #### Parameters
 

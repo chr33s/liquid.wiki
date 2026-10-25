@@ -4,7 +4,7 @@
 
 > **createTrie**\<`T`\>(`input`): [`Trie`](../wiki/TypeAlias.Trie)\<`T`\>
 
-Defined in: [util/operator-trie.ts:20](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/operator-trie.ts#L20)
+Defined in: [util/operator-trie.ts:20](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/operator-trie.ts#L20)
 
 ## Type Parameters
 

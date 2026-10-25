@@ -2,7 +2,7 @@
 
 # Interface: RenderFileOptions
 
-Defined in: [liquid-options.ts:120](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L120)
+Defined in: [liquid-options.ts:120](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L120)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [liquid-options.ts:120](https://github.com/chr33s/liquid/blob/9c18a9
 
 > `optional` **globals?**: `object`
 
-Defined in: [liquid-options.ts:105](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L105)
+Defined in: [liquid-options.ts:105](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L105)
 
 Same as `globals` on LiquidOptions, but only for current render() call
 
@@ -28,7 +28,7 @@ Same as `globals` on LiquidOptions, but only for current render() call
 
 > `optional` **lookupType?**: [`LookupType`](../wiki/Enumeration.LookupType)
 
-Defined in: [liquid-options.ts:121](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L121)
+Defined in: [liquid-options.ts:121](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L121)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [liquid-options.ts:121](https://github.com/chr33s/liquid/blob/9c18a9
 
 > `optional` **outputLengthLimit?**: `number`
 
-Defined in: [liquid-options.ts:117](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L117)
+Defined in: [liquid-options.ts:117](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L117)
 
 For DoS handling, limit total output length in one `render()` call.
 
@@ -50,7 +50,7 @@ For DoS handling, limit total output length in one `render()` call.
 
 > `optional` **ownPropertyOnly?**: `boolean`
 
-Defined in: [liquid-options.ts:113](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L113)
+Defined in: [liquid-options.ts:113](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L113)
 
 Same as `ownPropertyOnly` on LiquidOptions, but only for current render() call
 
@@ -64,7 +64,7 @@ Same as `ownPropertyOnly` on LiquidOptions, but only for current render() call
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/operation.ts#L2)
+Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/operation.ts#L2)
 
 #### Inherited from
 
@@ -76,7 +76,7 @@ Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/9c18a9d5
 
 > `optional` **strictVariables?**: `boolean`
 
-Defined in: [liquid-options.ts:109](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L109)
+Defined in: [liquid-options.ts:109](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L109)
 
 Same as `strictVariables` on LiquidOptions, but only for current render() call
 
@@ -90,7 +90,7 @@ Same as `strictVariables` on LiquidOptions, but only for current render() call
 
 > `optional` **templateLimit?**: `number`
 
-Defined in: [liquid-options.ts:115](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/liquid-options.ts#L115)
+Defined in: [liquid-options.ts:115](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L115)
 
 For DoS handling, limit total renders of tag/HTML/output in one `render()` call.
 

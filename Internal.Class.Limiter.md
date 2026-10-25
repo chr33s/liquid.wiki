@@ -2,7 +2,7 @@
 
 # Class: Limiter
 
-Defined in: [util/limiter.ts:3](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/limiter.ts#L3)
+Defined in: [util/limiter.ts:3](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/limiter.ts#L3)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [util/limiter.ts:3](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **new Limiter**(`resource`, `limit`): `Limiter`
 
-Defined in: [util/limiter.ts:7](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/limiter.ts#L7)
+Defined in: [util/limiter.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/limiter.ts#L7)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [util/limiter.ts:7](https://github.com/chr33s/liquid/blob/9c18a9d581
 
 > **get** **remaining**(): `number`
 
-Defined in: [util/limiter.ts:11](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/limiter.ts#L11)
+Defined in: [util/limiter.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/limiter.ts#L11)
 
 ##### Returns
 
@@ -46,7 +46,7 @@ Defined in: [util/limiter.ts:11](https://github.com/chr33s/liquid/blob/9c18a9d58
 
 > **check**(`count`): `void`
 
-Defined in: [util/limiter.ts:25](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/limiter.ts#L25)
+Defined in: [util/limiter.ts:25](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/limiter.ts#L25)
 
 #### Parameters
 
@@ -64,7 +64,7 @@ Defined in: [util/limiter.ts:25](https://github.com/chr33s/liquid/blob/9c18a9d58
 
 > **release**(`count`): `void`
 
-Defined in: [util/limiter.ts:20](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/limiter.ts#L20)
+Defined in: [util/limiter.ts:20](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/limiter.ts#L20)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [util/limiter.ts:20](https://github.com/chr33s/liquid/blob/9c18a9d58
 
 > **use**(`count`): `void`
 
-Defined in: [util/limiter.ts:14](https://github.com/chr33s/liquid/blob/9c18a9d581293495f470ec81eb374e23fd35191b/src/util/limiter.ts#L14)
+Defined in: [util/limiter.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/limiter.ts#L14)
 
 #### Parameters
 
