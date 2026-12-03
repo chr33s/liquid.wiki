@@ -2,7 +2,7 @@
 
 # Class: Hash
 
-Defined in: [template/hash.ts:16](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/hash.ts#L16)
+Defined in: [template/hash.ts:16](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/hash.ts#L16)
 
 Key-Value Pairs Representing Tag Arguments
 Example:
@@ -17,7 +17,7 @@ Example:
 
 > **new Hash**(`input`, `jekyllStyle?`): `Hash`
 
-Defined in: [template/hash.ts:19](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/hash.ts#L19)
+Defined in: [template/hash.ts:19](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/hash.ts#L19)
 
 #### Parameters
 
@@ -39,7 +39,7 @@ Defined in: [template/hash.ts:19](https://github.com/chr33s/liquid/blob/59cb31c1
 
 > **hash**: [`HashValueTokens`](../wiki/Internal.TypeAlias.HashValueTokens) = `{}`
 
-Defined in: [template/hash.ts:17](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/hash.ts#L17)
+Defined in: [template/hash.ts:17](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/hash.ts#L17)
 
 ## Methods
 
@@ -47,7 +47,7 @@ Defined in: [template/hash.ts:17](https://github.com/chr33s/liquid/blob/59cb31c1
 
 > **render**(`ctx`): `Generator`\<`unknown`, `Record`\<`string`, `any`\>, `unknown`\>
 
-Defined in: [template/hash.ts:26](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/hash.ts#L26)
+Defined in: [template/hash.ts:26](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/hash.ts#L26)
 
 #### Parameters
 

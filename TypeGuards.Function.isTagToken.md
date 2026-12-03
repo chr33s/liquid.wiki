@@ -4,7 +4,7 @@
 
 > **isTagToken**(`val`): `val is TagToken`
 
-Defined in: [util/type-guards.ts:34](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/type-guards.ts#L34)
+Defined in: [util/type-guards.ts:34](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/type-guards.ts#L34)
 
 ## Parameters
 

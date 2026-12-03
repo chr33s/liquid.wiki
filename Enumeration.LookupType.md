@@ -2,7 +2,7 @@
 
 # Enumeration: LookupType
 
-Defined in: [fs/loader.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L13)
+Defined in: [fs/loader.ts:13](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L13)
 
 ## Enumeration Members
 
@@ -10,7 +10,7 @@ Defined in: [fs/loader.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **Layouts**: `"layouts"`
 
-Defined in: [fs/loader.ts:15](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L15)
+Defined in: [fs/loader.ts:15](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L15)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [fs/loader.ts:15](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **Partials**: `"partials"`
 
-Defined in: [fs/loader.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L14)
+Defined in: [fs/loader.ts:14](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L14)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [fs/loader.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **Root**: `"root"`
 
-Defined in: [fs/loader.ts:16](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L16)
+Defined in: [fs/loader.ts:16](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L16)

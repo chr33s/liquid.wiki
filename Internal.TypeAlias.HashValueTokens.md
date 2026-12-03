@@ -4,4 +4,4 @@
 
 > **HashValueTokens** = `Record`\<`string`, [`Token`](../wiki/Class.Token) \| `undefined`\>
 
-Defined in: [template/hash.ts:6](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/hash.ts#L6)
+Defined in: [template/hash.ts:6](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/hash.ts#L6)

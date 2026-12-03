@@ -2,7 +2,7 @@
 
 # Interface: FilterToken
 
-Defined in: [tokens/filter-token.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/filter-token.ts#L5)
+Defined in: [tokens/filter-token.ts:5](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/filter-token.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tokens/filter-token.ts:5](https://github.com/chr33s/liquid/blob/59c
 
 > **args**: [`FilterArg`](../wiki/Internal.TypeAlias.FilterArg)[]
 
-Defined in: [tokens/filter-token.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/filter-token.ts#L8)
+Defined in: [tokens/filter-token.ts:8](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/filter-token.ts#L8)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [tokens/filter-token.ts:8](https://github.com/chr33s/liquid/blob/59c
 
 > **begin**: `number`
 
-Defined in: [tokens/token.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L7)
+Defined in: [tokens/token.ts:7](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L7)
 
 #### Inherited from
 
@@ -34,7 +34,7 @@ Defined in: [tokens/token.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > **end**: `number`
 
-Defined in: [tokens/token.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L8)
+Defined in: [tokens/token.ts:8](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L8)
 
 #### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: [tokens/token.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > `optional` **file?**: `string`
 
-Defined in: [tokens/token.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L9)
+Defined in: [tokens/token.ts:9](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L9)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [tokens/token.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > **input**: `string`
 
-Defined in: [tokens/token.ts:6](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L6)
+Defined in: [tokens/token.ts:6](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L6)
 
 #### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [tokens/token.ts:6](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > **kind**: [`TokenKind`](../wiki/Enumeration.TokenKind)
 
-Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L5)
+Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L5)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [tokens/token.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > **name**: `string`
 
-Defined in: [tokens/filter-token.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/filter-token.ts#L7)
+Defined in: [tokens/filter-token.ts:7](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/filter-token.ts#L7)
 
 ## Methods
 
@@ -90,7 +90,7 @@ Defined in: [tokens/filter-token.ts:7](https://github.com/chr33s/liquid/blob/59c
 
 > **getPosition**(): `number`[]
 
-Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L14)
+Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L14)
 
 #### Returns
 
@@ -106,7 +106,7 @@ Defined in: [tokens/token.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **getText**(): `string`
 
-Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L11)
+Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L11)
 
 #### Returns
 
@@ -122,7 +122,7 @@ Defined in: [tokens/token.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **size**(): `number`
 
-Defined in: [tokens/token.ts:24](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tokens/token.ts#L24)
+Defined in: [tokens/token.ts:24](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tokens/token.ts#L24)
 
 #### Returns
 

@@ -4,4 +4,4 @@
 
 > **OutputEscapeOption** = `"escape"` \| `"json"` \| [`OutputEscape`](../wiki/Internal.TypeAlias.OutputEscape)
 
-Defined in: [liquid-options.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L14)
+Defined in: [liquid-options.ts:14](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L14)

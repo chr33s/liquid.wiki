@@ -2,7 +2,7 @@
 
 # Class: LiquidLookupError
 
-Defined in: [util/error.ts:104](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L104)
+Defined in: [util/error.ts:104](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L104)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [util/error.ts:104](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > **new LiquidLookupError**(`message`): `LiquidLookupError`
 
-Defined in: [util/error.ts:106](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L106)
+Defined in: [util/error.ts:106](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L106)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [util/error.ts:106](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > `readonly` **code**: `"ENOENT"` = `'ENOENT'`
 
-Defined in: [util/error.ts:105](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L105)
+Defined in: [util/error.ts:105](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L105)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [util/error.ts:105](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > `static` **is**(`obj`): `obj is LiquidLookupError`
 
-Defined in: [util/error.ts:110](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L110)
+Defined in: [util/error.ts:110](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L110)
 
 #### Parameters
 

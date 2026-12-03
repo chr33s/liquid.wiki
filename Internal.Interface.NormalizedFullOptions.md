@@ -2,7 +2,7 @@
 
 # Interface: NormalizedFullOptions
 
-Defined in: [liquid-options.ts:132](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L132)
+Defined in: [liquid-options.ts:138](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L138)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [liquid-options.ts:132](https://github.com/chr33s/liquid/blob/59cb31
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [liquid-options.ts:18](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L18)
+Defined in: [liquid-options.ts:18](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L18)
 
 #### Inherited from
 
@@ -26,7 +26,7 @@ Defined in: [liquid-options.ts:18](https://github.com/chr33s/liquid/blob/59cb31c
 
 > `optional` **cache?**: [`LiquidCache`](../wiki/Internal.TypeAlias.LiquidCache)
 
-Defined in: [liquid-options.ts:139](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L139)
+Defined in: [liquid-options.ts:145](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L145)
 
 Whether or not to cache resolved templates. Defaults to `false`.
 
@@ -40,7 +40,7 @@ Whether or not to cache resolved templates. Defaults to `false`.
 
 > `optional` **catchAllErrors?**: `boolean`
 
-Defined in: [liquid-options.ts:44](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L44)
+Defined in: [liquid-options.ts:44](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L44)
 
 Catch all errors instead of exit upon one. Please note that render errors won't be reached when parse fails.
 
@@ -54,7 +54,7 @@ Catch all errors instead of exit upon one. Please note that render errors won't 
 
 > **dateFormat**: `string`
 
-Defined in: [liquid-options.ts:147](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L147)
+Defined in: [liquid-options.ts:153](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L153)
 
 Default date format to use if the date filter doesn't include a format. Defaults to `%A, %B %-e, %Y at %-l:%M %P %z`.
 
@@ -68,7 +68,7 @@ Default date format to use if the date filter doesn't include a format. Defaults
 
 > **dynamicPartials**: `boolean`
 
-Defined in: [liquid-options.ts:141](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L141)
+Defined in: [liquid-options.ts:147](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L147)
 
 If set, treat the `filepath` parameter in `{%include filepath %}` and `{%layout filepath%}` as a variable, otherwise as a literal value. Defaults to `true`.
 
@@ -82,7 +82,7 @@ If set, treat the `filepath` parameter in `{%include filepath %}` and `{%layout 
 
 > **extname**: `string`
 
-Defined in: [liquid-options.ts:138](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L138)
+Defined in: [liquid-options.ts:144](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L144)
 
 Add a extname (if filepath doesn't include one) before template file lookup. Eg: setting to `".html"` will allow including file by basename. Defaults to `""`.
 
@@ -96,7 +96,7 @@ Add a extname (if filepath doesn't include one) before template file lookup. Eg:
 
 > **fs**: [`FS`](../wiki/Interface.FS)
 
-Defined in: [liquid-options.ts:142](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L142)
+Defined in: [liquid-options.ts:148](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L148)
 
 `fs` is used to override the default file-system module with a custom implementation.
 
@@ -110,7 +110,7 @@ Defined in: [liquid-options.ts:142](https://github.com/chr33s/liquid/blob/59cb31
 
 > **globals**: `object`
 
-Defined in: [liquid-options.ts:159](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L159)
+Defined in: [liquid-options.ts:165](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L165)
 
 the global scope passed down to all partial and layout templates, i.e. templates included by `include`, `layout` and `render` tags.
 
@@ -124,7 +124,7 @@ the global scope passed down to all partial and layout templates, i.e. templates
 
 > **greedy**: `boolean`
 
-Defined in: [liquid-options.ts:158](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L158)
+Defined in: [liquid-options.ts:164](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L164)
 
 Whether `trim*Left`/`trim*Right` is greedy. When set to `true`, all consecutive blank characters including `\n` will be trimmed regardless of line breaks. Defaults to `true`.
 
@@ -138,7 +138,7 @@ Whether `trim*Left`/`trim*Right` is greedy. When set to `true`, all consecutive 
 
 > **groupedExpressions**: `boolean`
 
-Defined in: [liquid-options.ts:161](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L161)
+Defined in: [liquid-options.ts:167](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L167)
 
 Allow parenthesized expressions as operands in conditions and loops, e.g. `{% if (foo | upcase) == "BAR" %}`. This is a non-standard extension to Liquid. Defaults to `false`.
 
@@ -152,7 +152,7 @@ Allow parenthesized expressions as operands in conditions and loops, e.g. `{% if
 
 > **jekyllInclude**: `boolean`
 
-Defined in: [liquid-options.ts:137](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L137)
+Defined in: [liquid-options.ts:143](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L143)
 
 Use jekyll style include, pass parameters to `include` variable of current scope. Defaults to `false`.
 
@@ -166,7 +166,7 @@ Use jekyll style include, pass parameters to `include` variable of current scope
 
 > `optional` **jekyllWhere?**: `boolean`
 
-Defined in: [liquid-options.ts:30](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L30)
+Defined in: [liquid-options.ts:30](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L30)
 
 Use jekyll style where filter, enables array item match. Defaults to `false`.
 
@@ -180,7 +180,7 @@ Use jekyll style where filter, enables array item match. Defaults to `false`.
 
 > **jsTruthy**: `boolean`
 
-Defined in: [liquid-options.ts:140](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L140)
+Defined in: [liquid-options.ts:146](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L146)
 
 Use JavaScript Truthiness. Defaults to `false`.
 
@@ -194,7 +194,7 @@ Use JavaScript Truthiness. Defaults to `false`.
 
 > `optional` **keyValueSeparator?**: `string`
 
-Defined in: [liquid-options.ts:78](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L78)
+Defined in: [liquid-options.ts:78](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L78)
 
 keyValue separator
 
@@ -208,7 +208,7 @@ keyValue separator
 
 > **layouts**: `string`[]
 
-Defined in: [liquid-options.ts:135](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L135)
+Defined in: [liquid-options.ts:141](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L141)
 
 A directory or an array of directories from where to resolve layout templates. If it's an array, the files are looked up in the order they occur in the array. Defaults to `root`
 
@@ -222,7 +222,7 @@ A directory or an array of directories from where to resolve layout templates. I
 
 > **lenientIf**: `boolean`
 
-Defined in: [liquid-options.ts:146](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L146)
+Defined in: [liquid-options.ts:152](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L152)
 
 Modifies the behavior of `strictVariables`. If set, a single undefined variable will *not* cause an exception in the context of the `if`/`elsif`/`unless` tag and the `default` filter. Instead, it will evaluate to `false` and `null`, respectively. Irrelevant if `strictVariables` is not set. Defaults to `false`. *
 
@@ -236,7 +236,7 @@ Modifies the behavior of `strictVariables`. If set, a single undefined variable 
 
 > **locale**: `string`
 
-Defined in: [liquid-options.ts:148](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L148)
+Defined in: [liquid-options.ts:154](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L154)
 
 Default locale, will be used by date filter. Defaults to system locale.
 
@@ -250,7 +250,7 @@ Default locale, will be used by date filter. Defaults to system locale.
 
 > **maxDepth**: `number`
 
-Defined in: [liquid-options.ts:165](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L165)
+Defined in: [liquid-options.ts:171](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L171)
 
 For DoS handling, limit nesting depth of `{% render %}`, `{% include %}`, and `{% layout %}` tags. Defaults to `128`.
 
@@ -260,11 +260,27 @@ For DoS handling, limit nesting depth of `{% render %}`, `{% include %}`, and `{
 
 ***
 
+### nestingLimit
+
+> **nestingLimit**: `number`
+
+Defined in: [liquid-options.ts:172](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L172)
+
+For DoS handling, limit parse-time nesting depth of tags and of parenthesized ranges and groups. Deep nesting otherwise
+overflows the call stack, and whether that happens depends on the runtime's stack size. Defaults to `100`, the
+nesting limit of Shopify Liquid.
+
+#### Overrides
+
+[`NormalizedOptions`](../wiki/Internal.Interface.NormalizedOptions).[`nestingLimit`](../wiki/Internal.Interface.NormalizedOptions#nestinglimit)
+
+***
+
 ### operators
 
 > **operators**: [`Operators`](../wiki/TypeAlias.Operators)
 
-Defined in: [liquid-options.ts:160](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L160)
+Defined in: [liquid-options.ts:166](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L166)
 
 An object of operators for conditional statements. Defaults to the regular Liquid operators.
 
@@ -278,7 +294,7 @@ An object of operators for conditional statements. Defaults to the regular Liqui
 
 > `optional` **orderedFilterParameters?**: `boolean`
 
-Defined in: [liquid-options.ts:88](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L88)
+Defined in: [liquid-options.ts:88](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L88)
 
 Respect parameter order when using filters like "for ... reversed limit", Defaults to `false`.
 
@@ -292,7 +308,7 @@ Respect parameter order when using filters like "for ... reversed limit", Defaul
 
 > **outputDelimiterLeft**: `string`
 
-Defined in: [liquid-options.ts:155](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L155)
+Defined in: [liquid-options.ts:161](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L161)
 
 The left delimiter for liquid outputs. *
 
@@ -306,7 +322,7 @@ The left delimiter for liquid outputs. *
 
 > **outputDelimiterRight**: `string`
 
-Defined in: [liquid-options.ts:156](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L156)
+Defined in: [liquid-options.ts:162](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L162)
 
 The right delimiter for liquid outputs. *
 
@@ -320,7 +336,7 @@ The right delimiter for liquid outputs. *
 
 > `optional` **outputEscape?**: [`OutputEscape`](../wiki/Internal.TypeAlias.OutputEscape)
 
-Defined in: [liquid-options.ts:129](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L129)
+Defined in: [liquid-options.ts:135](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L135)
 
 Default escape filter applied to output values, when set, you'll have to add `| raw` for values don't need to be escaped. Defaults to `undefined`.
 
@@ -334,7 +350,7 @@ Default escape filter applied to output values, when set, you'll have to add `| 
 
 > **outputLengthLimit**: `number`
 
-Defined in: [liquid-options.ts:164](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L164)
+Defined in: [liquid-options.ts:170](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L170)
 
 For DoS handling, limit total output length in one `render()` call.
 
@@ -348,7 +364,7 @@ For DoS handling, limit total output length in one `render()` call.
 
 > **ownPropertyOnly**: `boolean`
 
-Defined in: [liquid-options.ts:145](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L145)
+Defined in: [liquid-options.ts:151](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L151)
 
 Limit template property reads on plain scope objects to own properties. Defaults to `true`. See https://github.com/chr33s/liquid/wiki/Tutorials.Document.Security-Model
 
@@ -362,7 +378,7 @@ Limit template property reads on plain scope objects to own properties. Defaults
 
 > **parseLimit**: `number`
 
-Defined in: [liquid-options.ts:162](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L162)
+Defined in: [liquid-options.ts:168](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L168)
 
 For DoS handling, limit total length of templates parsed in one `parse()` call. A typical PC can handle 1e8 (100M) characters without issues.
 
@@ -376,7 +392,7 @@ For DoS handling, limit total length of templates parsed in one `parse()` call. 
 
 > **partials**: `string`[]
 
-Defined in: [liquid-options.ts:134](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L134)
+Defined in: [liquid-options.ts:140](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L140)
 
 A directory or an array of directories from where to resolve included templates. If it's an array, the files are looked up in the order they occur in the array. Defaults to `root`
 
@@ -390,7 +406,7 @@ A directory or an array of directories from where to resolve included templates.
 
 > **preserveTimezones**: `boolean`
 
-Defined in: [liquid-options.ts:157](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L157)
+Defined in: [liquid-options.ts:163](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L163)
 
 Whether input strings to date filter preserve the given timezone *
 
@@ -404,7 +420,7 @@ Whether input strings to date filter preserve the given timezone *
 
 > **relativeReference**: `boolean`
 
-Defined in: [liquid-options.ts:136](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L136)
+Defined in: [liquid-options.ts:142](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L142)
 
 Allow refer to layouts/partials by relative pathname. To avoid arbitrary filesystem read, paths been referenced also need to be within corresponding root, partials, layouts. Defaults to `true`.
 
@@ -418,7 +434,7 @@ Allow refer to layouts/partials by relative pathname. To avoid arbitrary filesys
 
 > **root**: `string`[]
 
-Defined in: [liquid-options.ts:133](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L133)
+Defined in: [liquid-options.ts:139](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L139)
 
 A directory or an array of directories from where to resolve layout and include templates, and the filename passed to `.renderFile()`. If it's an array, the files are looked up in the order they occur in the array. Defaults to `["."]`
 
@@ -432,7 +448,7 @@ A directory or an array of directories from where to resolve layout and include 
 
 > `optional` **sourceByteLimit?**: `number`
 
-Defined in: [liquid-options.ts:17](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L17)
+Defined in: [liquid-options.ts:17](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L17)
 
 #### Inherited from
 
@@ -444,7 +460,7 @@ Defined in: [liquid-options.ts:17](https://github.com/chr33s/liquid/blob/59cb31c
 
 > **strictFilters**: `boolean`
 
-Defined in: [liquid-options.ts:143](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L143)
+Defined in: [liquid-options.ts:149](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L149)
 
 Whether or not to assert filter existence. If set to `false`, undefined filters will be skipped. Otherwise, undefined filters will cause an exception. Defaults to `false`.
 
@@ -458,7 +474,7 @@ Whether or not to assert filter existence. If set to `false`, undefined filters 
 
 > **strictVariables**: `boolean`
 
-Defined in: [liquid-options.ts:144](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L144)
+Defined in: [liquid-options.ts:150](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L150)
 
 Whether or not to assert variable existence.  If set to `false`, undefined variables will be rendered as empty string.  Otherwise, undefined variables will cause an exception. Defaults to `false`.
 
@@ -472,7 +488,7 @@ Whether or not to assert variable existence.  If set to `false`, undefined varia
 
 > **tagDelimiterLeft**: `string`
 
-Defined in: [liquid-options.ts:153](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L153)
+Defined in: [liquid-options.ts:159](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L159)
 
 The left delimiter for liquid tags. *
 
@@ -486,7 +502,7 @@ The left delimiter for liquid tags. *
 
 > **tagDelimiterRight**: `string`
 
-Defined in: [liquid-options.ts:154](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L154)
+Defined in: [liquid-options.ts:160](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L160)
 
 The right delimiter for liquid tags. *
 
@@ -500,7 +516,7 @@ The right delimiter for liquid tags. *
 
 > **templateLimit**: `number`
 
-Defined in: [liquid-options.ts:163](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L163)
+Defined in: [liquid-options.ts:169](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L169)
 
 For DoS handling, limit total renders of tag/HTML/output in one `render()` call.
 
@@ -514,7 +530,7 @@ For DoS handling, limit total renders of tag/HTML/output in one `render()` call.
 
 > `optional` **templates?**: `object`
 
-Defined in: [liquid-options.ts:80](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L80)
+Defined in: [liquid-options.ts:80](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L80)
 
 Render from an in-memory `templates` mapping instead of the file system. When `templates` is set, Liquid uses the provided mapping for template lookup (including includes, layouts, and partials), and file-system options such as `fs`, `root`, `partials`, `layouts`, and `relativeReference` are effectively bypassed for those lookups.
 
@@ -532,7 +548,7 @@ Render from an in-memory `templates` mapping instead of the file system. When `t
 
 > `optional` **timezoneOffset?**: `string` \| `number`
 
-Defined in: [liquid-options.ts:50](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L50)
+Defined in: [liquid-options.ts:50](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L50)
 
 JavaScript timezone name or timezoneOffset for `date` filter, default to local time. That means if you're in Australia (UTC+10), it'll default to `-600` or `Australia/Lindeman`
 
@@ -546,7 +562,7 @@ JavaScript timezone name or timezoneOffset for `date` filter, default to local t
 
 > **trimOutputLeft**: `boolean`
 
-Defined in: [liquid-options.ts:152](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L152)
+Defined in: [liquid-options.ts:158](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L158)
 
 Similar to `trimOutputRight`, whereas the `\n` is exclusive. Defaults to `false`. See Whitespace Control for details.
 
@@ -560,7 +576,7 @@ Similar to `trimOutputRight`, whereas the `\n` is exclusive. Defaults to `false`
 
 > **trimOutputRight**: `boolean`
 
-Defined in: [liquid-options.ts:151](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L151)
+Defined in: [liquid-options.ts:157](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L157)
 
 Strip blank characters (including ` `, `\t`, and `\r`) from the right of values (`{{ }}`) until `\n` (inclusive). Defaults to `false`.
 
@@ -574,7 +590,7 @@ Strip blank characters (including ` `, `\t`, and `\r`) from the right of values 
 
 > **trimTagLeft**: `boolean`
 
-Defined in: [liquid-options.ts:150](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L150)
+Defined in: [liquid-options.ts:156](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L156)
 
 Similar to `trimTagRight`, whereas the `\n` is exclusive. Defaults to `false`. See Whitespace Control for details.
 
@@ -588,7 +604,7 @@ Similar to `trimTagRight`, whereas the `\n` is exclusive. Defaults to `false`. S
 
 > **trimTagRight**: `boolean`
 
-Defined in: [liquid-options.ts:149](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/liquid-options.ts#L149)
+Defined in: [liquid-options.ts:155](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/liquid-options.ts#L155)
 
 Strip blank characters (including ` `, `\t`, and `\r`) from the right of tags (`{% %}`) until `\n` (inclusive). Defaults to `false`.
 

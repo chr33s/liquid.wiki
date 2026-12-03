@@ -2,7 +2,7 @@
 
 # Class: RenderError
 
-Defined in: [util/error.ts:45](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L45)
+Defined in: [util/error.ts:45](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L45)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [util/error.ts:45](https://github.com/chr33s/liquid/blob/59cb31c1ed0
 
 > **new RenderError**(`err`, `tpl`): `RenderError`
 
-Defined in: [util/error.ts:47](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L47)
+Defined in: [util/error.ts:47](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L47)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [util/error.ts:47](https://github.com/chr33s/liquid/blob/59cb31c1ed0
 
 > `readonly` **code**: `"RENDER_ERROR"` = `'RENDER_ERROR'`
 
-Defined in: [util/error.ts:46](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L46)
+Defined in: [util/error.ts:46](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L46)
 
 #### Overrides
 
@@ -52,7 +52,7 @@ Defined in: [util/error.ts:46](https://github.com/chr33s/liquid/blob/59cb31c1ed0
 
 > **context**: `string` = `''`
 
-Defined in: [util/error.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L8)
+Defined in: [util/error.ts:8](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L8)
 
 #### Inherited from
 
@@ -64,7 +64,7 @@ Defined in: [util/error.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > `optional` **originalError?**: `Error`
 
-Defined in: [util/error.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L9)
+Defined in: [util/error.ts:9](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L9)
 
 #### Inherited from
 
@@ -76,7 +76,7 @@ Defined in: [util/error.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **token**: [`Token`](../wiki/Class.Token)
 
-Defined in: [util/error.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L7)
+Defined in: [util/error.ts:7](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L7)
 
 #### Inherited from
 
@@ -88,7 +88,7 @@ Defined in: [util/error.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > `protected` **update**(): `void`
 
-Defined in: [util/error.ts:15](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L15)
+Defined in: [util/error.ts:15](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L15)
 
 #### Returns
 
@@ -104,7 +104,7 @@ Defined in: [util/error.ts:15](https://github.com/chr33s/liquid/blob/59cb31c1ed0
 
 > `static` **is**(`obj`): `obj is RenderError`
 
-Defined in: [util/error.ts:53](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L53)
+Defined in: [util/error.ts:53](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L53)
 
 #### Parameters
 

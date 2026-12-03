@@ -2,7 +2,7 @@
 
 # Interface: StaticAnalysisOptions
 
-Defined in: [template/analysis.ts:120](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L120)
+Defined in: [template/analysis.ts:120](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L120)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [template/analysis.ts:120](https://github.com/chr33s/liquid/blob/59c
 
 > `optional` **partials?**: `boolean`
 
-Defined in: [template/analysis.ts:124](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L124)
+Defined in: [template/analysis.ts:124](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L124)
 
 When `true` (the default), try to load partial templates and analyze them too.
 
@@ -24,7 +24,7 @@ When `true` (the default), try to load partial templates and analyze them too.
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/operation.ts#L2)
+Defined in: [util/operation.ts:2](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/operation.ts#L2)
 
 #### Inherited from
 

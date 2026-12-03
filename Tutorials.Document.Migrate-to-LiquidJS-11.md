@@ -152,7 +152,8 @@ Invalid constructor options throw [LiquidOptionError](../wiki/Class.LiquidOption
 
 - `root`, `partials`, and `layouts` must be a string or an array of strings. `null` no longer becomes an empty list.
 - Boolean options such as `strictFilters` must be booleans, and string options such as `extname` must be strings. `strictFilters: 1` throws.
-- `parseLimit`, `templateLimit`, `outputLengthLimit`, and `maxDepth` must be nonnegative numbers.
+- `parseLimit`, `templateLimit`, `outputLengthLimit`, `maxDepth`, and `nestingLimit` must be nonnegative numbers.
+- Tags and parenthesized expressions nested deeper than `nestingLimit` (default `100`) throw [LiquidLimitError](../wiki/Class.LiquidLimitError) at parse time.
 - A custom `cache` must implement `read`, `write`, and `remove`.
 
 `render`, `parseAndRender`, and `renderFile` resolve to a string. A non-string result, such as a top-level `break`, resolves to `''`.

@@ -2,7 +2,7 @@
 
 # Class: CycleTag
 
-Defined in: [tags/cycle.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/cycle.ts#L5)
+Defined in: [tags/cycle.ts:5](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tags/cycle.ts#L5)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [tags/cycle.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **new CycleTag**(`token`, `remainTokens`, `liquid`): `default`
 
-Defined in: [tags/cycle.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/cycle.ts#L8)
+Defined in: [tags/cycle.ts:8](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tags/cycle.ts#L8)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [tags/cycle.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **liquid**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L13)
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L13)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **name**: `string`
 
-Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L12)
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L12)
 
 #### Inherited from
 
@@ -68,7 +68,7 @@ Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **token**: [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template-impl.ts#L2)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
 
-Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L14)
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L14)
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **arguments**(): [`Arguments`](../wiki/TypeAlias.Arguments)
 
-Defined in: [tags/cycle.ts:45](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/cycle.ts#L45)
+Defined in: [tags/cycle.ts:45](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tags/cycle.ts#L45)
 
 #### Returns
 
@@ -104,7 +104,7 @@ Defined in: [tags/cycle.ts:45](https://github.com/chr33s/liquid/blob/59cb31c1ed0
 
 > **render**(`ctx`, `emitter`): `Generator`\<`unknown`, `unknown`, `unknown`\>
 
-Defined in: [tags/cycle.ts:28](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/tags/cycle.ts#L28)
+Defined in: [tags/cycle.ts:28](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/tags/cycle.ts#L28)
 
 #### Parameters
 

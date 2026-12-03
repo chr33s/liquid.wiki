@@ -2,7 +2,7 @@
 
 # Interface: LoaderOptions
 
-Defined in: [fs/loader.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L5)
+Defined in: [fs/loader.ts:5](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L5)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [fs/loader.ts:5](https://github.com/chr33s/liquid/blob/59cb31c1ed058
 
 > **extname**: `string`
 
-Defined in: [fs/loader.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L7)
+Defined in: [fs/loader.ts:7](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L7)
 
 ***
 
@@ -18,7 +18,7 @@ Defined in: [fs/loader.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed058
 
 > **fs**: [`FS`](../wiki/Interface.FS)
 
-Defined in: [fs/loader.ts:6](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L6)
+Defined in: [fs/loader.ts:6](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L6)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [fs/loader.ts:6](https://github.com/chr33s/liquid/blob/59cb31c1ed058
 
 > **layouts**: `string`[]
 
-Defined in: [fs/loader.ts:10](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L10)
+Defined in: [fs/loader.ts:10](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L10)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [fs/loader.ts:10](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **partials**: `string`[]
 
-Defined in: [fs/loader.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L9)
+Defined in: [fs/loader.ts:9](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L9)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [fs/loader.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed058
 
 > **relativeReference**: `boolean`
 
-Defined in: [fs/loader.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L11)
+Defined in: [fs/loader.ts:11](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L11)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [fs/loader.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed05
 
 > **root**: `string`[]
 
-Defined in: [fs/loader.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/loader.ts#L8)
+Defined in: [fs/loader.ts:8](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/loader.ts#L8)

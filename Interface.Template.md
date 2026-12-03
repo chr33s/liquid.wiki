@@ -2,7 +2,7 @@
 
 # Interface: Template
 
-Defined in: [template/template.ts:34](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L34)
+Defined in: [template/template.ts:34](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L34)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [template/template.ts:34](https://github.com/chr33s/liquid/blob/59cb
 
 > **token**: [`Token`](../wiki/Class.Token)
 
-Defined in: [template/template.ts:35](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L35)
+Defined in: [template/template.ts:35](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L35)
 
 ## Methods
 
@@ -18,7 +18,7 @@ Defined in: [template/template.ts:35](https://github.com/chr33s/liquid/blob/59cb
 
 > `optional` **arguments**(): [`Arguments`](../wiki/TypeAlias.Arguments)
 
-Defined in: [template/template.ts:38](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L38)
+Defined in: [template/template.ts:38](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L38)
 
 #### Returns
 
@@ -30,7 +30,7 @@ Defined in: [template/template.ts:38](https://github.com/chr33s/liquid/blob/59cb
 
 > `optional` **blockScope**(`child?`): `Iterable`\<`string`\>
 
-Defined in: [template/template.ts:39](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L39)
+Defined in: [template/template.ts:39](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L39)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [template/template.ts:39](https://github.com/chr33s/liquid/blob/59cb
 
 > `optional` **children**(`partials`, `options?`): `Generator`\<`unknown`, `Template`[]\>
 
-Defined in: [template/template.ts:37](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L37)
+Defined in: [template/template.ts:37](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L37)
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [template/template.ts:37](https://github.com/chr33s/liquid/blob/59cb
 
 > `optional` **localScope**(): `Iterable`\<[`IdentifierToken`](../wiki/Internal.Class.IdentifierToken) \| [`QuotedToken`](../wiki/Interface.QuotedToken)\>
 
-Defined in: [template/template.ts:40](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L40)
+Defined in: [template/template.ts:40](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L40)
 
 #### Returns
 
@@ -82,7 +82,7 @@ Defined in: [template/template.ts:40](https://github.com/chr33s/liquid/blob/59cb
 
 > `optional` **partialScope**(): [`PartialScope`](../wiki/Interface.PartialScope) \| `undefined`
 
-Defined in: [template/template.ts:41](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L41)
+Defined in: [template/template.ts:41](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L41)
 
 #### Returns
 
@@ -94,7 +94,7 @@ Defined in: [template/template.ts:41](https://github.com/chr33s/liquid/blob/59cb
 
 > **render**(`ctx`, `emitter`): `any`
 
-Defined in: [template/template.ts:36](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template.ts#L36)
+Defined in: [template/template.ts:36](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template.ts#L36)
 
 #### Parameters
 

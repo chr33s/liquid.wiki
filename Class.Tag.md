@@ -2,7 +2,7 @@
 
 # Abstract Class: Tag
 
-Defined in: [template/tag.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L11)
+Defined in: [template/tag.ts:11](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L11)
 
 ## Extends
 
@@ -42,7 +42,7 @@ Defined in: [template/tag.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **new Tag**(`token`, `remainTokens`, `liquid`): `Tag`
 
-Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L16)
+Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L16)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [template/tag.ts:16](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **liquid**: [`Liquid`](../wiki/Class.Liquid)
 
-Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L13)
+Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L13)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [template/tag.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **name**: `string`
 
-Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L12)
+Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L12)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [template/tag.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > **token**: [`TagToken`](../wiki/Class.TagToken)
 
-Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/template-impl.ts#L2)
+Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/template-impl.ts#L2)
 
 #### Implementation of
 
@@ -104,7 +104,7 @@ Defined in: [template/template-impl.ts:2](https://github.com/chr33s/liquid/blob/
 
 > `protected` **tokenizer**: [`Tokenizer`](../wiki/Class.Tokenizer)
 
-Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L14)
+Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L14)
 
 ## Methods
 
@@ -112,7 +112,7 @@ Defined in: [template/tag.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1e
 
 > `abstract` **render**(`ctx`, `emitter`): `unknown`
 
-Defined in: [template/tag.ts:22](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/tag.ts#L22)
+Defined in: [template/tag.ts:22](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/tag.ts#L22)
 
 #### Parameters
 

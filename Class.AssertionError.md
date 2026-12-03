@@ -2,7 +2,7 @@
 
 # Class: AssertionError
 
-Defined in: [util/error.ts:151](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L151)
+Defined in: [util/error.ts:151](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L151)
 
 ## Extends
 
@@ -14,7 +14,7 @@ Defined in: [util/error.ts:151](https://github.com/chr33s/liquid/blob/59cb31c1ed
 
 > **new AssertionError**(`message`): `AssertionError`
 
-Defined in: [util/error.ts:152](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/util/error.ts#L152)
+Defined in: [util/error.ts:152](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/util/error.ts#L152)
 
 #### Parameters
 

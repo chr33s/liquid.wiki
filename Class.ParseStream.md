@@ -2,7 +2,7 @@
 
 # Class: ParseStream\<T\>
 
-Defined in: [parser/parse-stream.ts:7](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/parse-stream.ts#L7)
+Defined in: [parser/parse-stream.ts:7](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/parser/parse-stream.ts#L7)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [parser/parse-stream.ts:7](https://github.com/chr33s/liquid/blob/59c
 
 > **new ParseStream**\<`T`\>(`tokens`, `parseToken`): `ParseStream`\<`T`\>
 
-Defined in: [parser/parse-stream.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/parse-stream.ts#L13)
+Defined in: [parser/parse-stream.ts:13](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/parser/parse-stream.ts#L13)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [parser/parse-stream.ts:13](https://github.com/chr33s/liquid/blob/59
 
 > **on**\<`T2`\>(`name`, `cb`): `ParseStream`\<`T`\>
 
-Defined in: [parser/parse-stream.ts:17](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/parse-stream.ts#L17)
+Defined in: [parser/parse-stream.ts:17](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/parser/parse-stream.ts#L17)
 
 #### Type Parameters
 
@@ -66,7 +66,7 @@ Defined in: [parser/parse-stream.ts:17](https://github.com/chr33s/liquid/blob/59
 
 > **start**(): `ParseStream`\<`T`\>
 
-Defined in: [parser/parse-stream.ts:28](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/parse-stream.ts#L28)
+Defined in: [parser/parse-stream.ts:28](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/parser/parse-stream.ts#L28)
 
 #### Returns
 
@@ -78,7 +78,7 @@ Defined in: [parser/parse-stream.ts:28](https://github.com/chr33s/liquid/blob/59
 
 > **stop**(): `ParseStream`\<`T`\>
 
-Defined in: [parser/parse-stream.ts:42](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/parser/parse-stream.ts#L42)
+Defined in: [parser/parse-stream.ts:42](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/parser/parse-stream.ts#L42)
 
 #### Returns
 

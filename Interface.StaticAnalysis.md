@@ -2,7 +2,7 @@
 
 # Interface: StaticAnalysis
 
-Defined in: [template/analysis.ts:95](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L95)
+Defined in: [template/analysis.ts:95](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L95)
 
 The result of calling `analyze()`.
 
@@ -12,7 +12,7 @@ The result of calling `analyze()`.
 
 > **globals**: [`Variables`](../wiki/TypeAlias.Variables)
 
-Defined in: [template/analysis.ts:111](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L111)
+Defined in: [template/analysis.ts:111](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L111)
 
 Variables that are not in scope. These could be a "global" variables that are
 expected to be provided by the application developer, or possible mistakes
@@ -28,7 +28,7 @@ a different location.
 
 > **locals**: [`Variables`](../wiki/TypeAlias.Variables)
 
-Defined in: [template/analysis.ts:117](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L117)
+Defined in: [template/analysis.ts:117](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L117)
 
 Template variables that are added to the template local scope using tags like
 `assign`, `capture` or `increment`.
@@ -39,7 +39,7 @@ Template variables that are added to the template local scope using tags like
 
 > **variables**: [`Variables`](../wiki/TypeAlias.Variables)
 
-Defined in: [template/analysis.ts:100](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L100)
+Defined in: [template/analysis.ts:100](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L100)
 
 All variables, whether they are in scope or not. Including references to names
 such as `forloop` from the `for` tag.

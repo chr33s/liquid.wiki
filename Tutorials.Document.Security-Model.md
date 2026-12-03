@@ -1,6 +1,6 @@
 [@chr33s/liquid](../wiki/globals) / [Tutorials](../wiki/Document.Tutorials) / Security Model
 
-LiquidJS provides DoS-oriented limits (`parseLimit`, `templateLimit`, `outputLengthLimit`, `maxDepth`) to reduce risk. This page summarizes those limits, [\`ownPropertyOnly\`](../wiki/Interface.LiquidOptions#ownpropertyonly), custom [\`Drop\`](../wiki/Class.Drop) usage, and the security boundary to assume in production.
+LiquidJS provides DoS-oriented limits (`parseLimit`, `templateLimit`, `outputLengthLimit`, `maxDepth`, `nestingLimit`) to reduce risk. This page summarizes those limits, [\`ownPropertyOnly\`](../wiki/Interface.LiquidOptions#ownpropertyonly), custom [\`Drop\`](../wiki/Class.Drop) usage, and the security boundary to assume in production.
 
 ## At a glance
 
@@ -10,6 +10,7 @@ LiquidJS ships a thin cooperative DoS layer:
 - [templateLimit](../wiki/Interface.LiquidOptions#templatelimit): limit total tag/HTML/output nodes rendered per `render()` call.
 - [outputLengthLimit](../wiki/Interface.LiquidOptions#outputlengthlimit): limit total output length per `render()` call.
 - [maxDepth](../wiki/Interface.LiquidOptions#maxdepth): limit nesting depth of `{% render %}`, `{% include %}`, and `{% layout %}`.
+- [nestingLimit](../wiki/Interface.LiquidOptions#nestinglimit): limit parse-time nesting depth of tags and parenthesized expressions.
 - Strftime numeric pad widths in the `date` filter are capped at `1_000_000` (1M) per conversion.
 - Range bounds outside JavaScript's safe integer range, including infinities, are rejected to prevent non-terminating numeric iteration.
 
@@ -44,6 +45,10 @@ Each template node (the `for` tag, literal `order: `, output `{{i}}`, and so on)
 ### maxDepth
 
 [maxDepth](../wiki/Interface.LiquidOptions#maxdepth) limits how deeply `{% render %}`, `{% include %}`, and `{% layout %}` can nest. Defaults to `128`. This limit applies to asynchronous rendering as a DoS guard.
+
+### nestingLimit
+
+[nestingLimit](../wiki/Interface.LiquidOptions#nestinglimit) limits how deeply tags (such as `{% if %}` inside `{% if %}`) and parenthesized ranges or groups can nest at parse time. Defaults to `100`, the nesting limit of Shopify Liquid. A block tag parses its body recursively, so without this limit a template within `parseLimit` can overflow the call stack, and whether it does depends on the runtime's stack size. The limit makes the outcome deterministic: a [LiquidLimitError](../wiki/Class.LiquidLimitError) with `nesting depth limit exceeded`.
 
 The `memoryLimit` option was removed in v11; enforce memory limits at the host or process level instead.
 

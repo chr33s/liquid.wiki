@@ -2,7 +2,7 @@
 
 # Interface: FS
 
-Defined in: [fs/fs.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L8)
+Defined in: [fs/fs.ts:8](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L8)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [fs/fs.ts:8](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca
 
 > `optional` **contains?**: (`root`, `file`, `options?`) => `boolean` \| `Promise`\<`boolean`\>
 
-Defined in: [fs/fs.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L12)
+Defined in: [fs/fs.ts:12](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L12)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [fs/fs.ts:12](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bc
 
 > `optional` **dirname?**: (`file`) => `string`
 
-Defined in: [fs/fs.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L14)
+Defined in: [fs/fs.ts:14](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L14)
 
 #### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [fs/fs.ts:14](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bc
 
 > **exists**: (`filepath`, `options?`) => `boolean` \| `Promise`\<`boolean`\>
 
-Defined in: [fs/fs.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L9)
+Defined in: [fs/fs.ts:9](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L9)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [fs/fs.ts:9](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca
 
 > `optional` **fallback?**: (`file`) => `string` \| `undefined`
 
-Defined in: [fs/fs.ts:15](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L15)
+Defined in: [fs/fs.ts:15](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L15)
 
 #### Parameters
 
@@ -94,7 +94,7 @@ Defined in: [fs/fs.ts:15](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bc
 
 > **readFile**: (`filepath`, `options?`) => `string` \| `Promise`\<`string`\>
 
-Defined in: [fs/fs.ts:10](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L10)
+Defined in: [fs/fs.ts:10](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L10)
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [fs/fs.ts:10](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bc
 
 > **resolve**: (`dir`, `file`, `ext`) => `string`
 
-Defined in: [fs/fs.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L11)
+Defined in: [fs/fs.ts:11](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L11)
 
 #### Parameters
 
@@ -142,4 +142,4 @@ Defined in: [fs/fs.ts:11](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bc
 
 > `optional` **sep?**: `string`
 
-Defined in: [fs/fs.ts:13](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/fs/fs.ts#L13)
+Defined in: [fs/fs.ts:13](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/fs/fs.ts#L13)

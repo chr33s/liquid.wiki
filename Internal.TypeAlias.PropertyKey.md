@@ -4,4 +4,4 @@
 
 > **PropertyKey** = `string` \| `number`
 
-Defined in: [context/context.ts:22](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/context/context.ts#L22)
+Defined in: [context/context.ts:22](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/context/context.ts#L22)

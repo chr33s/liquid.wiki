@@ -4,6 +4,6 @@
 
 > **SegmentArray** = (`string` \| `number` \| `SegmentArray`)[]
 
-Defined in: [template/analysis.ts:30](https://github.com/chr33s/liquid/blob/59cb31c1ed0581bca0861eaf89e7c923c6d4b477/src/template/analysis.ts#L30)
+Defined in: [template/analysis.ts:30](https://github.com/chr33s/liquid/blob/6206841e0ad66a706dcf00c1232e7216c26cfa8d/src/template/analysis.ts#L30)
 
 A variable's segments as an array, possibly with nested arrays of segments.
